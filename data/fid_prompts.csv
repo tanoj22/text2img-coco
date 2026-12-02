@@ -1,0 +1,501 @@
+prompt_id,image_id,prompt,category,real_image_path
+f001,139,a woman standing in a kitchen by a window,microwave,data/processed/000000000139.jpg
+f002,632,"bedroom scene with a bookcase, blue comforter and window",chair,data/processed/000000000632.jpg
+f003,1490,"black and white of a person wearing a wetsuit standing on a surfboard and holding out a paddle, in a large body of water outside",surfboard,data/processed/000000001490.jpg
+f004,8844,an african woman is smiling above a large group of bananas,banana,data/processed/000000008844.jpg
+f005,8899,a red bricked building with a green door and graffiti,fire hydrant,data/processed/000000008899.jpg
+f006,11699,two women are imposing together as one holds her luggage,suitcase,data/processed/000000011699.jpg
+f007,11760,three zebra facing the camera in a field,zebra,data/processed/000000011760.jpg
+f008,13597,a slice of chocolate cake is on a small plate,dining table,data/processed/000000013597.jpg
+f009,14380,a steel truss bridge carries a roadway over a rail yard,train,data/processed/000000014380.jpg
+f010,15497,a cat is playing with a computer mouse,mouse,data/processed/000000015497.jpg
+f011,15956,a woman exercising a brown horse in a riding ring,horse,data/processed/000000015956.jpg
+f012,16502,the sheep is standing all alone on the rock,sheep,data/processed/000000016502.jpg
+f013,17207,a yellow white and red bus lost a wheel,bus,data/processed/000000017207.jpg
+f014,17627,small parking lot of cars in front of a stone building,bus,data/processed/000000017627.jpg
+f015,19221,a view of a piece of broccoli with a person holding it,broccoli,data/processed/000000019221.jpg
+f016,19924,a woman with a tie smoking a cigarette with a big smile,tie,data/processed/000000019924.jpg
+f017,21465,a cabinet with some paint on top of it,vase,data/processed/000000021465.jpg
+f018,22705,a woman is standing and smiling as she holds a wine glass in front of a refrigerator,refrigerator,data/processed/000000022705.jpg
+f019,23781,a variety of different vegetables and some strawberries,broccoli,data/processed/000000023781.jpg
+f020,25096,a young boy cutting a skate board shaped cake,knife,data/processed/000000025096.jpg
+f021,26690,a man is high in the air as he skateboards on the ramp,skateboard,data/processed/000000026690.jpg
+f022,28285,a white clock tower at the top of a tiled building,clock,data/processed/000000028285.jpg
+f023,28452,the refrigerator has a drink and a carton of eggs in it,refrigerator,data/processed/000000028452.jpg
+f024,29596,"a room with a couch, table set with dinnerware and a television",tv,data/processed/000000029596.jpg
+f025,30213,kitchen with many old appliances and many pots and pans,refrigerator,data/processed/000000030213.jpg
+f026,32334,man and woman doing a toast with a glass of wine,wine glass,data/processed/000000032334.jpg
+f027,32861,a man standing in a hallway with an umbrella and rain coming down,umbrella,data/processed/000000032861.jpg
+f028,33759,a little kid swinging a bat in a baseball game,sports ball,data/processed/000000033759.jpg
+f029,34873,a large dining room features wooden cabinets and a marble counter top,sink,data/processed/000000034873.jpg
+f030,35279,there is a tennis racket and a laptop on the floor,laptop,data/processed/000000035279.jpg
+f031,36494,"a crowd of people sitting in a room, with a clock tower in front",refrigerator,data/processed/000000036494.jpg
+f032,37670,someone demonstrating how a remote control toilet works,toilet,data/processed/000000037670.jpg
+f033,37751,a person on dirt bike riding down a hill with mountains in background,backpack,data/processed/000000037751.jpg
+f034,38576,a black and white photo of a desk with a keyboard and monitor,mouse,data/processed/000000038576.jpg
+f035,39405,a member of a tennis doubles team just returned a volley,backpack,data/processed/000000039405.jpg
+f036,39477,"a small room with a futon couch, a sewing machine on a table, and a flatscreen tv",couch,data/processed/000000039477.jpg
+f037,39484,a city has colorful buildings and signs among cars,dining table,data/processed/000000039484.jpg
+f038,40757,a small childi is laying in a bed,tv,data/processed/000000040757.jpg
+f039,44068,teddy bear sitting on wicker chair with red cushion,teddy bear,data/processed/000000044068.jpg
+f040,44652,an old airplane is flying through the sky,airplane,data/processed/000000044652.jpg
+f041,47010,giraffes walking near water surrounded by a forest,cow,data/processed/000000047010.jpg
+f042,47121,a cat drinking from a sink faucet that was left running,bowl,data/processed/000000047121.jpg
+f043,50149,bunches of bananas hanging from a fruit stand display,banana,data/processed/000000050149.jpg
+f044,54967,a couple of cars are driving down a city street,car,data/processed/000000054967.jpg
+f045,55150,two children in a stroller among cars in a rental lot,book,data/processed/000000055150.jpg
+f046,55167,a large bus driving down a road,truck,data/processed/000000055167.jpg
+f047,56344,a couple of monitors are on a desk,keyboard,data/processed/000000056344.jpg
+f048,57232,old baseball bats are turned into a seat,chair,data/processed/000000057232.jpg
+f049,57597,young females playing soccer on a green soccer field,bench,data/processed/000000057597.jpg
+f050,58384,three elephants in a cage at a green field,elephant,data/processed/000000058384.jpg
+f051,60899,a toddler playing with a hairbrush in a living room,book,data/processed/000000060899.jpg
+f052,62355,the ump and baseball players on the field,baseball bat,data/processed/000000062355.jpg
+f053,62692,a girl that is on a tennis court with a racket,tennis racket,data/processed/000000062692.jpg
+f054,63965,a woman is holding a slice of red and white cake,cake,data/processed/000000063965.jpg
+f055,64084,a batch of bread slices sitting on a plate,spoon,data/processed/000000064084.jpg
+f056,65798,baseball players getting paid to play a game,baseball glove,data/processed/000000065798.jpg
+f057,66231,chefs and cooks are preparing meals in a restaurant kichen,orange,data/processed/000000066231.jpg
+f058,66841,"a whimsical artistic toaster has eyes, a mouth, a nose, spoon feet, spoon ears, and a mixing beater tail",toaster,data/processed/000000066841.jpg
+f059,67534,a man wearing a collar shirt with a blue tie,person,data/processed/000000067534.jpg
+f060,67616,a group of people sitting at a table next to a traffic filled street,parking meter,data/processed/000000067616.jpg
+f061,69224,two people at a table eating doughnuts and drinking milk,chair,data/processed/000000069224.jpg
+f062,69795,lavender flowers are in flower pot on a windowsill,vase,data/processed/000000069795.jpg
+f063,71938,a boy asleep with a cell phone on his face,cell phone,data/processed/000000071938.jpg
+f064,73153,a person standing in a forest using a cell phone,cell phone,data/processed/000000073153.jpg
+f065,76416,a double decker bus that is parked in front of a big building,bicycle,data/processed/000000076416.jpg
+f066,77396,these two cats are playing in a room that has a large tv and a laptop computer,remote,data/processed/000000077396.jpg
+f067,78266,the cramped interior of a passenger ship's kitchen,orange,data/processed/000000078266.jpg
+f068,79034,a blue fire hydrant in a clearing of trees,fire hydrant,data/processed/000000079034.jpg
+f069,80022,a person is getting ready to hit a tennis ball,tennis racket,data/processed/000000080022.jpg
+f070,81594,a woman holding an umbrella while standing on top of a wooden deck,handbag,data/processed/000000081594.jpg
+f071,81738,a hand holding a knife and about to cut a large birthday cake,dining table,data/processed/000000081738.jpg
+f072,84362,a cat laying on top of a striped chair,cat,data/processed/000000084362.jpg
+f073,85772,young man swinging a tennis racket on a tennis court,tennis racket,data/processed/000000085772.jpg
+f074,87244,a fire hydrant sits by itself in front of a business,fire hydrant,data/processed/000000087244.jpg
+f075,88269,a bowl of tomato soup with two grilled cheese sandwiches on a plate,bowl,data/processed/000000088269.jpg
+f076,88345,a woman posing in front of a sculpture at a bar,clock,data/processed/000000088345.jpg
+f077,89296,a man in red jacket and shorts in a batting cage,person,data/processed/000000089296.jpg
+f078,90108,an empty bathroom with blue walls on the lights on,sink,data/processed/000000090108.jpg
+f079,92091,a baby girl chews on a stick with a teddy bear in hand,toothbrush,data/processed/000000092091.jpg
+f080,92660,a half broccoli half cheese pizza that needs to be cooked,broccoli,data/processed/000000092660.jpg
+f081,93717,a boy on a bike watches a boy on a skateboard go over a ramp,skateboard,data/processed/000000093717.jpg
+f082,97924,three people try to guide a horse into a trailer,truck,data/processed/000000097924.jpg
+f083,98520,a jet is towed down the tarmac on a dreary gray day,airplane,data/processed/000000098520.jpg
+f084,101787,a plane is flying in a blue cloudy sky,airplane,data/processed/000000101787.jpg
+f085,102411,two people sitting on a motorcycle in the street next to a beach,car,data/processed/000000102411.jpg
+f086,105014,"a salad is in a red container and has lettuce, tomatoes and bits of carrots in it",fork,data/processed/000000105014.jpg
+f087,106912,a person rising a skate board in a lot,skateboard,data/processed/000000106912.jpg
+f088,107094,a man is skiing on a bridge with snow,backpack,data/processed/000000107094.jpg
+f089,110282,a stop light that is next to some trees and grass,traffic light,data/processed/000000110282.jpg
+f090,110721,a plane pulled up to a gate with the jet bridge out,airplane,data/processed/000000110721.jpg
+f091,111036,an old oven left outside in the garbage,oven,data/processed/000000111036.jpg
+f092,111951,modern bathroom with two sinks a toilet and a shower,toilet,data/processed/000000111951.jpg
+f093,113720,a couple is sitting at a table eating pizza,fork,data/processed/000000113720.jpg
+f094,116208,"a large pizza is shown on a table, with bottles and glasses of wine",cup,data/processed/000000116208.jpg
+f095,116362,a bowl with a bunch of food in it sitting on a table,carrot,data/processed/000000116362.jpg
+f096,117744,a young girl standing on a grate with a racket,tennis racket,data/processed/000000117744.jpg
+f097,119445,a baseball player swinging a bat at a ball,baseball bat,data/processed/000000119445.jpg
+f098,122046,"a young asian woman model sitting on a folding chair in a sleeveless dress, high heels and holding an umbrella",umbrella,data/processed/000000122046.jpg
+f099,124798,a yellow and blue bus is on a busy street,truck,data/processed/000000124798.jpg
+f100,126110,a dog is looking out the window of a yellow truck,dog,data/processed/000000126110.jpg
+f101,127263,a couple of men playing a game of frisbee,frisbee,data/processed/000000127263.jpg
+f102,127270,a tennis player prepares to serve the ball,bench,data/processed/000000127270.jpg
+f103,127517,several surfboards standing in a row on the beach,surfboard,data/processed/000000127517.jpg
+f104,128658,"a waffle with syrup, a scoop of ice cream, and sliced strawberries and bananas on a plate",banana,data/processed/000000128658.jpg
+f105,130613,a picture of cooked fish in a tray,dining table,data/processed/000000130613.jpg
+f106,132587,a young man sitting on top of a white bench,bird,data/processed/000000132587.jpg
+f107,133343,a young man wearing a tie and sunglasses is looking away,tie,data/processed/000000133343.jpg
+f108,133969,batter taking swing at ball at home plate during sanctioned game,bench,data/processed/000000133969.jpg
+f109,134112,a small dog laying on a bed next to a laptop computer,dog,data/processed/000000134112.jpg
+f110,136600,a lap top sits on a small desk with jars and candles around it,laptop,data/processed/000000136600.jpg
+f111,137294,a man is cooking in an outdoor state of the art commercial looking oven in the midst of a farm,oven,data/processed/000000137294.jpg
+f112,137576,a group of cows in a fenced in area,cow,data/processed/000000137576.jpg
+f113,138115,bald man making a face and pursing lips looking at orange,orange,data/processed/000000138115.jpg
+f114,138492,an image of a dog playing with a frisbee,frisbee,data/processed/000000138492.jpg
+f115,138954,slices of food are arranged around food piled on a plate,apple,data/processed/000000138954.jpg
+f116,140270,a woman dressed in english riding clothes rides a horse,horse,data/processed/000000140270.jpg
+f117,144932,a couple of boats sitting on top of a body of water,boat,data/processed/000000144932.jpg
+f118,147205,a piece of roast meat with walnuts and mushrooms on a serving plate,cake,data/processed/000000147205.jpg
+f119,147338,a yellow fire hydrant with an angry face drawn on it,fire hydrant,data/processed/000000147338.jpg
+f120,147740,woman carrying a bunch of bananas on top of her hat,motorcycle,data/processed/000000147740.jpg
+f121,148508,black and white picture with a single red bus and a crowd of people lining the streets,bus,data/processed/000000148508.jpg
+f122,151051,a person on skis going down a mountain slope,skis,data/processed/000000151051.jpg
+f123,151938,a woman holding an umbrella whiile standing by a counter,umbrella,data/processed/000000151938.jpg
+f124,153632,a plate of food at the table with meat,bowl,data/processed/000000153632.jpg
+f125,155571,an elephant walking alone in a grassy area,elephant,data/processed/000000155571.jpg
+f126,156292,a wall has many different clocks on display,clock,data/processed/000000156292.jpg
+f127,157756,a clock tower by street next to cars at night,bicycle,data/processed/000000157756.jpg
+f128,157767,several people at a gathering where there is food present,spoon,data/processed/000000157767.jpg
+f129,158744,a split photo of a person standing on a street corner,fire hydrant,data/processed/000000158744.jpg
+f130,159311,a pair of zebra's leaning over eating grass in a field,zebra,data/processed/000000159311.jpg
+f131,160556,a person sitting at a desk with a monitor and keyboard,microwave,data/processed/000000160556.jpg
+f132,164883,a man holding his face next to a picture on a television screen while holding a game controller,remote,data/processed/000000164883.jpg
+f133,166918,a long wooden restaurant table surrounded by people seated,spoon,data/processed/000000166918.jpg
+f134,167902,black and yellow bird with colorful beak sitting on a branch,bird,data/processed/000000167902.jpg
+f135,168337,a woman is pulling luggage on to a sidewalk near a fire hydrant,fire hydrant,data/processed/000000168337.jpg
+f136,169076,a dog laying in a room near a television and dresser,bed,data/processed/000000169076.jpg
+f137,170739,three elephants reaching over a metal fence with their trunks,elephant,data/processed/000000170739.jpg
+f138,172571,a very thick pizza is on a plate with one piece taken,wine glass,data/processed/000000172571.jpg
+f139,172856,"a faded stop sign with two street signs above, in a rural area",stop sign,data/processed/000000172856.jpg
+f140,173091,"a simple lunch includes a coffee drink, fruit and a sandwich wrap",bottle,data/processed/000000173091.jpg
+f141,175535,a white plate topped with two pieces of food next to white dishes,knife,data/processed/000000175535.jpg
+f142,176037,a transit bus riding through a city street at night,traffic light,data/processed/000000176037.jpg
+f143,176799,a couple of people skateboarding in a graffiti filled area,skateboard,data/processed/000000176799.jpg
+f144,177714,"plate full of cooked carrots, potatoes, and other vegetables",apple,data/processed/000000177714.jpg
+f145,179653,very tall clock behind wooden fence in residential area,clock,data/processed/000000179653.jpg
+f146,180487,a person they sitting down in a chair,cup,data/processed/000000180487.jpg
+f147,180751,man pouring different types of win into drinking glasses,refrigerator,data/processed/000000180751.jpg
+f148,181421,three people sitting side by side in a canoe with tow paddling and the middle person holding up an umbrella,boat,data/processed/000000181421.jpg
+f149,181542,a woman walking on a cross walk with cars driving on it,motorcycle,data/processed/000000181542.jpg
+f150,181796,a close-up of a plate of food containing meat and beans,fork,data/processed/000000181796.jpg
+f151,181969,a small brown dog curled up in sleep,dog,data/processed/000000181969.jpg
+f152,182417,there is a piece of cake on a plate with decorations on it,cake,data/processed/000000182417.jpg
+f153,183965,coffee with a bagel on a table nearby,hot dog,data/processed/000000183965.jpg
+f154,185292,a surfer looks tiny while surfing in the ocean,surfboard,data/processed/000000185292.jpg
+f155,185409,the many zebra are running in different directions,zebra,data/processed/000000185409.jpg
+f156,186422,a bear is coming out of the water and onto the rocks,bear,data/processed/000000186422.jpg
+f157,186632,the large bathroom has four sinks and a chandelier,vase,data/processed/000000186632.jpg
+f158,186980,a table and chairs in a small kitchen,microwave,data/processed/000000186980.jpg
+f159,188296,players and a referee playing on a football field,car,data/processed/000000188296.jpg
+f160,188465,a baseball player swings their bat at a ball,baseball glove,data/processed/000000188465.jpg
+f161,190853,someone holding a half eaten banana in their hand,banana,data/processed/000000190853.jpg
+f162,191288,"a female equestrian on a brown horse, jumping over a double hurdle",horse,data/processed/000000191288.jpg
+f163,191845,a crowd of people with umbrellas on a street,suitcase,data/processed/000000191845.jpg
+f164,192699,people are wearing helmets standing next to bikes in the woods,motorcycle,data/processed/000000192699.jpg
+f165,202001,a women with several piercings looking at her cell phone,cell phone,data/processed/000000202001.jpg
+f166,203317,a red bicycle leaned against a red stucco building with a graffiti covered door,bicycle,data/processed/000000203317.jpg
+f167,203546,a brown bear shaking the water off his body,bear,data/processed/000000203546.jpg
+f168,203629,the man is giving a thumbs up while on his phone,cup,data/processed/000000203629.jpg
+f169,205333,two people on skies on a snowy mountain slope,skis,data/processed/000000205333.jpg
+f170,206487,an old bus makes its way through an intersection of traffic,bus,data/processed/000000206487.jpg
+f171,207306,a large white stuffed bear sits on a trash can,teddy bear,data/processed/000000207306.jpg
+f172,209142,a table holding a white gown with peas and broccoli in it,broccoli,data/processed/000000209142.jpg
+f173,213255,a man choosing condiments at a hotdog stand,hot dog,data/processed/000000213255.jpg
+f174,215072,a couple of people sitting in chairs under an umbrella,cup,data/processed/000000215072.jpg
+f175,215114,a person sitting inside of an empty refrigerator,refrigerator,data/processed/000000215114.jpg
+f176,222094,road is littered with old cars and some wrecked trucks with a lone red and white stop sign at a grassy lot,stop sign,data/processed/000000222094.jpg
+f177,224200,a large dog is tied up to a fire hydrant,fire hydrant,data/processed/000000224200.jpg
+f178,226408,a blurry black an white image of a girl laying down,teddy bear,data/processed/000000226408.jpg
+f179,227399,a white and yellow train traveling down a road next to a red motorcycle,train,data/processed/000000227399.jpg
+f180,227491,a woman is sitting on a bench and is eating something,sandwich,data/processed/000000227491.jpg
+f181,228436,a bike parked up against a fence with a bag over it's seat,boat,data/processed/000000228436.jpg
+f182,229358,a man standing in front of a mirror in a room,toothbrush,data/processed/000000229358.jpg
+f183,229997,a bear sitting in the grass surrounded by five vultures,bear,data/processed/000000229997.jpg
+f184,230450,a row of parking meters on a curb side,parking meter,data/processed/000000230450.jpg
+f185,231831,a cat stands with its paws against a desk,scissors,data/processed/000000231831.jpg
+f186,235241,some people and a woman in a pink shirt and a yellow frisbee,frisbee,data/processed/000000235241.jpg
+f187,235399,a dog laying in the back of a moving truck,truck,data/processed/000000235399.jpg
+f188,235778,a person hanging paper kites to a wire,kite,data/processed/000000235778.jpg
+f189,236412,a plate of food is sitting on a red clothe,spoon,data/processed/000000236412.jpg
+f190,236599,a group of people flying kites of a lush green field,kite,data/processed/000000236599.jpg
+f191,239717,a man holding two plates of food while smiling,bottle,data/processed/000000239717.jpg
+f192,241319,two toothbrushes each in a glass on the sink,toothbrush,data/processed/000000241319.jpg
+f193,242060,a plate of pastry on a wood table and a glass of drink,cake,data/processed/000000242060.jpg
+f194,243199,bedroom scene of bed with laptop computer on the side,laptop,data/processed/000000243199.jpg
+f195,246968,a young woman standing in the kitchen pours from a large measuring cup,microwave,data/processed/000000246968.jpg
+f196,248111,the kitchen is white with brown counter tops and a white fridge,oven,data/processed/000000248111.jpg
+f197,248810,the adult giraffe is standing near a metal fence,giraffe,data/processed/000000248810.jpg
+f198,249219,this is a double-decker bus shown in a tropical area,bus,data/processed/000000249219.jpg
+f199,250758,the zebra is standing in the field with another zebra laying down in the background,zebra,data/processed/000000250758.jpg
+f200,251119,a sandwich with some strawberry yogurt and orange juice,hot dog,data/processed/000000251119.jpg
+f201,252216,a horse and a lama are standing next to each other,horse,data/processed/000000252216.jpg
+f202,254016,a conveyor belt with a lot of donuts getting fried up,donut,data/processed/000000254016.jpg
+f203,255664,a yellow dog runs to grab a yellow frisbee in the grass,dog,data/processed/000000255664.jpg
+f204,255749,people getting on a public bus at night,bus,data/processed/000000255749.jpg
+f205,256916,a silver pan topped with pepperoni pizza on a table,knife,data/processed/000000256916.jpg
+f206,257169,a woman holds a dryer in a bathroom,hair drier,data/processed/000000257169.jpg
+f207,257478,a close up of a baseball player holding a glove on the field,baseball glove,data/processed/000000257478.jpg
+f208,259625,an elephant that is using it's own trunk to touch a tree trunk,elephant,data/processed/000000259625.jpg
+f209,259690,a man in a wheel chair who is holding a baseball bat,truck,data/processed/000000259690.jpg
+f210,260105,three over easy cooked eggs with fried potatoes,spoon,data/processed/000000260105.jpg
+f211,260470,a counter topped with a large white frosted cake sitting next to small pastry,cake,data/processed/000000260470.jpg
+f212,261535,a female tennis player lifting up her skirt,sports ball,data/processed/000000261535.jpg
+f213,261888,a couple of people that are biking down a road,bicycle,data/processed/000000261888.jpg
+f214,263403,a surfer flies off the crest of a wave,surfboard,data/processed/000000263403.jpg
+f215,266981,people sit and walk around a large hotel parking lot,person,data/processed/000000266981.jpg
+f216,270705,a large bird perched on top of a stick near a window,bird,data/processed/000000270705.jpg
+f217,275198,a family holding umbrellas at a backyard barbecue,chair,data/processed/000000275198.jpg
+f218,276434,a bridge and groom cutting their wedding cake that has fruit on top,orange,data/processed/000000276434.jpg
+f219,279714,a baseball bat is in a window looking out over the street,parking meter,data/processed/000000279714.jpg
+f220,281447,horse in fenced pasture with others grazing on grasses,horse,data/processed/000000281447.jpg
+f221,281687,woman talking on cell phone on sidewalk with pedestrians nearby,handbag,data/processed/000000281687.jpg
+f222,282296,an old refrigerator sitting in a room,refrigerator,data/processed/000000282296.jpg
+f223,284764,man sitting at a table holding eating utensils in his hands over his food,knife,data/processed/000000284764.jpg
+f224,287347,there are two people working to cook a pizza,pizza,data/processed/000000287347.jpg
+f225,287527,two people standing side by side smiling and one wearing a tie,tie,data/processed/000000287527.jpg
+f226,289586,a giraffe in the display at the zoo,giraffe,data/processed/000000289586.jpg
+f227,290081,a group of oranges are sitting in the bowl,orange,data/processed/000000290081.jpg
+f228,290771,a living room set is displayed next to a large window with a view of a wooded area,dining table,data/processed/000000290771.jpg
+f229,291791,a vintage army motorcycle is shown on display,backpack,data/processed/000000291791.jpg
+f230,292155,this is a mulicolored stripe sun umbrella near a palm tree,umbrella,data/processed/000000292155.jpg
+f231,292446,a man eating pizza from pizza boxes on top of tables,tv,data/processed/000000292446.jpg
+f232,293044,"a tray of food on a wooden table with bread, carrots, sauce, nuts and a muffin",carrot,data/processed/000000293044.jpg
+f233,293390,a white sink a towel and some brown cabinets,toothbrush,data/processed/000000293390.jpg
+f234,293625,"two friends are sitting on the couch, enjoying a game played on the wii",remote,data/processed/000000293625.jpg
+f235,293794,an open market has a large table of bananas,banana,data/processed/000000293794.jpg
+f236,294162,the white laptop is turned off but left open,laptop,data/processed/000000294162.jpg
+f237,294350,a man preparing food in a restaurant kitchen,oven,data/processed/000000294350.jpg
+f238,295231,the sheep with most of it's wool shaved off stands near the herd,sheep,data/processed/000000295231.jpg
+f239,296222,the young man is holding a plate of food,handbag,data/processed/000000296222.jpg
+f240,297353,the man is standing on a bed playing guitar,bottle,data/processed/000000297353.jpg
+f241,297427,a man holding a cheeseburger made out of donuts,donut,data/processed/000000297427.jpg
+f242,297562,a baby sitting in a chair getting a haircut,scissors,data/processed/000000297562.jpg
+f243,297830,a dog sitting near a door with a bottle next to it,bottle,data/processed/000000297830.jpg
+f244,300913,a cat laying on a pillow on a couch,cat,data/processed/000000300913.jpg
+f245,301376,a business on the corner of a big busy city street,parking meter,data/processed/000000301376.jpg
+f246,302107,a baseball player taking a swing at a ball,baseball bat,data/processed/000000302107.jpg
+f247,304817,skate boarder crashed into the trees jumping over a fence,snowboard,data/processed/000000304817.jpg
+f248,305309,a boy swinging a baseball bat on a field near others,baseball bat,data/processed/000000305309.jpg
+f249,308430,a pan of stir fried vegetables being cooked,oven,data/processed/000000308430.jpg
+f250,308531,a large tall building with a clock on the top,bench,data/processed/000000308531.jpg
+f251,309655,a woman smiling with glasses on standing in the snow with two poles,skis,data/processed/000000309655.jpg
+f252,314182,four bowls of different eatables are kept on the slab,broccoli,data/processed/000000314182.jpg
+f253,316015,a cat sits on a computer desk next to a keyboard,keyboard,data/processed/000000316015.jpg
+f254,320664,traditional american comfort food arranged on a plate,knife,data/processed/000000320664.jpg
+f255,321118,a open laptop with a mouse beside it,mouse,data/processed/000000321118.jpg
+f256,322211,an open box of doughnuts on a table,donut,data/processed/000000322211.jpg
+f257,322610,people browse the shops while walking on a busy street,bench,data/processed/000000322610.jpg
+f258,322844,a teddy bear and a stuffed fish set next to each other,teddy bear,data/processed/000000322844.jpg
+f259,324614,a girl brushing her teeth holding up her other hand trying to shield from the camera,toothbrush,data/processed/000000324614.jpg
+f260,325306,a young zebra grooms its self in the sun,zebra,data/processed/000000325306.jpg
+f261,325347,a man holding a tennis racquet on a tennis court,tennis racket,data/processed/000000325347.jpg
+f262,325483,the two people stand next to each other playing the video game,remote,data/processed/000000325483.jpg
+f263,326082,a living room with a wooden floor filled with furniture,banana,data/processed/000000326082.jpg
+f264,327769,a cat curled up in a white bathroom sink,toilet,data/processed/000000327769.jpg
+f265,328117,there are fried doughnuts in a pan to buy,donut,data/processed/000000328117.jpg
+f266,328601,tennis player getting ready to back hand the ball over the net,sports ball,data/processed/000000328601.jpg
+f267,329827,a person on skis skiing down a mountain,skis,data/processed/000000329827.jpg
+f268,331817,a person is eating food at the table,wine glass,data/processed/000000331817.jpg
+f269,334309,a man taking a photo with his right hand and eating food with his left hand,pizza,data/processed/000000334309.jpg
+f270,336587,a stop sign sittin on a pole that is somewhat broken,stop sign,data/processed/000000336587.jpg
+f271,338304,sheep running through town all together in a crowd,sheep,data/processed/000000338304.jpg
+f272,338532,a giraffe looking and walking around a field,giraffe,data/processed/000000338532.jpg
+f273,339442,a sandwich and some grapes are sitting on top of a tablecloth,sandwich,data/processed/000000339442.jpg
+f274,340015,a pizza with sausage tomato green peppers and cheese,pizza,data/processed/000000340015.jpg
+f275,340894,two computers on a large wooden computer desk,keyboard,data/processed/000000340894.jpg
+f276,341094,a man poses with a picture of a bear and a car,bear,data/processed/000000341094.jpg
+f277,342367,a picture of a t.v. showing court room proceedings,laptop,data/processed/000000342367.jpg
+f278,343496,a person walking by stop sign at street intersection,stop sign,data/processed/000000343496.jpg
+f279,345027,a scooter and tiny truck at a beach dry dock,boat,data/processed/000000345027.jpg
+f280,345361,children at a birthday party sitting at a picnic table,spoon,data/processed/000000345361.jpg
+f281,345466,a baseball player throws a pitch while others watch from the dugout,baseball bat,data/processed/000000345466.jpg
+f282,346968,a smiling woman in uniform on a cell phone,book,data/processed/000000346968.jpg
+f283,347265,a person in the snow on some skis,skis,data/processed/000000347265.jpg
+f284,347335,a white plate topped with three different types of foods,fork,data/processed/000000347335.jpg
+f285,348045,three urinals each have small signs posted above them,toilet,data/processed/000000348045.jpg
+f286,348488,four black horses being driven across the sky on this ancient vase,horse,data/processed/000000348488.jpg
+f287,350002,a model in a blue and white dress sits for a photo,hair drier,data/processed/000000350002.jpg
+f288,350003,a fire engine has red and yellow checkers,suitcase,data/processed/000000350003.jpg
+f289,350054,there is a cat that is sitting in front of a tv,cat,data/processed/000000350054.jpg
+f290,355325,a pizza has been topped with ham near a large glass of wine,pizza,data/processed/000000355325.jpg
+f291,356094,a man prepares to swing his bat while another man looks at him on the baseball field,baseball glove,data/processed/000000356094.jpg
+f292,357501,a pair of gold scissors laying on a bag of decorations,scissors,data/processed/000000357501.jpg
+f293,357816,boy swinging a bat and about to hit a pitched ball,baseball bat,data/processed/000000357816.jpg
+f294,357888,a man holding a yellow kite while standing in a room,kite,data/processed/000000357888.jpg
+f295,358195,a young girl in tennis shoes riding a skateboard,skateboard,data/processed/000000358195.jpg
+f296,360325,furry goats and other animals in a crowded pen,sheep,data/processed/000000360325.jpg
+f297,361551,a few people are getting of a plane,suitcase,data/processed/000000361551.jpg
+f298,361730,a large group of people flying kites beside a body of water,kite,data/processed/000000361730.jpg
+f299,363207,"the bride and groom stand behind a square, multi-layer wedding cake",wine glass,data/processed/000000363207.jpg
+f300,363784,a bathtub is filled with junk in a dirty bathroom,sink,data/processed/000000363784.jpg
+f301,365095,soigo'd is soccer player number 8 preparing to kick a soccer ball,sports ball,data/processed/000000365095.jpg
+f302,365886,a person using a photo filter holding a samsung cell phone,cell phone,data/processed/000000365886.jpg
+f303,368752,a young boy sitting in front of a plate of food,cake,data/processed/000000368752.jpg
+f304,368982,a pair of scissor that is laying on a wooden table,scissors,data/processed/000000368982.jpg
+f305,369675,a passenger train is sitting at a station,train,data/processed/000000369675.jpg
+f306,369771,arrows show what to do with the bowls of food,sandwich,data/processed/000000369771.jpg
+f307,371042,a few tennis players play on an outdoor court,sports ball,data/processed/000000371042.jpg
+f308,371749,there are two women holding objects in their hands,couch,data/processed/000000371749.jpg
+f309,372718,some flowers in a clear vase filled with water,vase,data/processed/000000372718.jpg
+f310,376264,a desk topped with snacks and electronics with office supplies,book,data/processed/000000376264.jpg
+f311,376307,there are two people that are standing in a farmers market,apple,data/processed/000000376307.jpg
+f312,376365,a large orbital vase sits next to a candle on a table,potted plant,data/processed/000000376365.jpg
+f313,376478,a large flower in a vase is sitting on some wood,vase,data/processed/000000376478.jpg
+f314,377368,a bear shaped birthday cake with candles on a table,bench,data/processed/000000377368.jpg
+f315,377588,a baseball game as seen through the safety netting behind the batter,baseball glove,data/processed/000000377588.jpg
+f316,378244,a person in a ski suit skiing down a slope,snowboard,data/processed/000000378244.jpg
+f317,382009,a man leaning back with a tennis racquet in his hand,tennis racket,data/processed/000000382009.jpg
+f318,382030,"a cluttered collection of various items including a wig, shoes, umbrella and a photo",sports ball,data/processed/000000382030.jpg
+f319,383842,woman playing nintendo wii in font of business people in office,handbag,data/processed/000000383842.jpg
+f320,385719,a desktop setup with a laptop and two monitors,keyboard,data/processed/000000385719.jpg
+f321,385997,a dog quietly sleeping in his bed enjoying the sun,bed,data/processed/000000385997.jpg
+f322,386210,the fruits are all in a container in the window,apple,data/processed/000000386210.jpg
+f323,386277,a closeup of an orange still on the tree,orange,data/processed/000000386277.jpg
+f324,387383,a bed and comforter with three different cats sitting and laying down on the bed,bed,data/processed/000000387383.jpg
+f325,388056,several male baseball players playing a game while fans watch,baseball glove,data/processed/000000388056.jpg
+f326,389109,the personal sized pizza is on a table in the restaurant full of people,pizza,data/processed/000000389109.jpg
+f327,393014,a sandwich display and a sign at an eatery,sandwich,data/processed/000000393014.jpg
+f328,393838,a bunch of vegetables cooking in a pot,carrot,data/processed/000000393838.jpg
+f329,394940,the child poses with a fork on his dessert plate,cake,data/processed/000000394940.jpg
+f330,396518,"a person holding a stick, pushing a boat near a bunch of bamboo reeds",person,data/processed/000000396518.jpg
+f331,398377,three females impatiently waiting. two of them are on their cell phones,cell phone,data/processed/000000398377.jpg
+f332,400044,someone who is on a snowboard midair doing a trick,snowboard,data/processed/000000400044.jpg
+f333,400161,a bunch of remotes that are in cloth holders,remote,data/processed/000000400161.jpg
+f334,400803,a very large orange boat floating in a lake,boat,data/processed/000000400803.jpg
+f335,400815,the older man is sitting in the bed of a truck,suitcase,data/processed/000000400815.jpg
+f336,405195,a display of a variety of donuts at a store,hot dog,data/processed/000000405195.jpg
+f337,405306,a cat lays down on a bed,bed,data/processed/000000405306.jpg
+f338,405970,a large living room with a wall painted green,couch,data/processed/000000405970.jpg
+f339,405972,an adult giraffe standing next to a small elephant,elephant,data/processed/000000405972.jpg
+f340,406570,some apples oranges and another yellow and green fruit,apple,data/processed/000000406570.jpg
+f341,406611,a bunch of people are standing in the snow,skis,data/processed/000000406611.jpg
+f342,407614,an orange kitchen with a white refrigerator stove oven and dishwasher,potted plant,data/processed/000000407614.jpg
+f343,408774,a player running the bases of a base ball game while an opposing player goes for the ball,baseball glove,data/processed/000000408774.jpg
+f344,409630,a computer keyboard sitting next to a mouse,keyboard,data/processed/000000409630.jpg
+f345,410428,a herd of sheep are grazing in a green field,sheep,data/processed/000000410428.jpg
+f346,410735,various different pictures of food in a bowl,bowl,data/processed/000000410735.jpg
+f347,411530,a lot of people are skiing on the mountain,backpack,data/processed/000000411530.jpg
+f348,411754,a middle aged man is looking at his phone,backpack,data/processed/000000411754.jpg
+f349,412362,a group of three people standing next to each other in front of a doorway,cup,data/processed/000000412362.jpg
+f350,413247,a desk with a laptop a mouse and a bottle of water,laptop,data/processed/000000413247.jpg
+f351,413689,two women under sun umbrellas wait to across an urban street,traffic light,data/processed/000000413689.jpg
+f352,414673,a little boy swinging a bat while adults watch,baseball bat,data/processed/000000414673.jpg
+f353,415716,"a beige living room with a cabinet,flowers, lamp and armchair",mouse,data/processed/000000415716.jpg
+f354,416991,covered seating in front of a restaurant by a lake,umbrella,data/processed/000000416991.jpg
+f355,417608,a sandwich is cut sitting on a plate,sandwich,data/processed/000000417608.jpg
+f356,417632,a man pours a drink of wine for two companions,wine glass,data/processed/000000417632.jpg
+f357,417779,a red and grey fire hydrant on a street corner,stop sign,data/processed/000000417779.jpg
+f358,424975,a store covered in graffiti on a street corner,car,data/processed/000000424975.jpg
+f359,426241,many electronic devises and a tangle of wires are on and around the desk,keyboard,data/processed/000000426241.jpg
+f360,428867,"green, yellow, and pink teddy bears sitting on top of a table on display",teddy bear,data/processed/000000428867.jpg
+f361,429109,trains and buses in a town with a large mountain behind it,train,data/processed/000000429109.jpg
+f362,429623,the pizza is being served with a cold soda,fork,data/processed/000000429623.jpg
+f363,431727,two bears are perched on trees out in the fog,bear,data/processed/000000431727.jpg
+f364,431876,a group of people on some horses that are standing on a road,traffic light,data/processed/000000431876.jpg
+f365,433915,a video screen with faces of a couple of guys on it,tv,data/processed/000000433915.jpg
+f366,439854,children are playing near a beach at sunset,skateboard,data/processed/000000439854.jpg
+f367,440507,a blue suitcase sits on the floor in front of 2 pair of shoes,suitcase,data/processed/000000440507.jpg
+f368,440617,an image of a bus that is going down the tracks,traffic light,data/processed/000000440617.jpg
+f369,441491,three beautiful young ladies eating one slice of pizza,pizza,data/processed/000000441491.jpg
+f370,441586,"man on a contraption, surrounded by a bicycle and another person",bicycle,data/processed/000000441586.jpg
+f371,442480,a twin propeller plane sits parked on a run way,airplane,data/processed/000000442480.jpg
+f372,442746,a woman standing on a lush green park holding a green frisbee,frisbee,data/processed/000000442746.jpg
+f373,444275,a microwave that is sitting outside in the street,microwave,data/processed/000000444275.jpg
+f374,445365,the two giraffes are standing in a pasture,giraffe,data/processed/000000445365.jpg
+f375,445602,the skier is at the bottom of the mountain in the snow,skis,data/processed/000000445602.jpg
+f376,445658,a kitchen area features a white refrigerator a stove and other appliances and brown cabinets,microwave,data/processed/000000445658.jpg
+f377,446005,a kitchen with dark wood cabinets and black appliances,oven,data/processed/000000446005.jpg
+f378,447465,a person on skis with ski poles standing at the top of a hill,snowboard,data/processed/000000447465.jpg
+f379,448076,a group of people wait in a red reception area,potted plant,data/processed/000000448076.jpg
+f380,449190,a wrap served with a container of bacon and another container of vegetables,cup,data/processed/000000449190.jpg
+f381,451571,meal with corn on the cob placed on a plate,sandwich,data/processed/000000451571.jpg
+f382,453981,two baby animals are play fighting with eat other,bear,data/processed/000000453981.jpg
+f383,455301,a baby looking at a picture book while mother looks on,bed,data/processed/000000455301.jpg
+f384,455624,a man is on the motor bike with a helemt,motorcycle,data/processed/000000455624.jpg
+f385,455981,a white toilet bowl with the lid up and seat down,toilet,data/processed/000000455981.jpg
+f386,458755,a person petting the head of a cute fluffy sheep,sheep,data/processed/000000458755.jpg
+f387,460147,a city street filled with lots of traffic and lined with buildings,motorcycle,data/processed/000000460147.jpg
+f388,463542,a group of skiers going downhill together,snowboard,data/processed/000000463542.jpg
+f389,463618,a woman holds a baby while sitting next to a cage with a bird in it,couch,data/processed/000000463618.jpg
+f390,463842,a bunch of bottle sitting under a little bed,bottle,data/processed/000000463842.jpg
+f391,464358,a bed with stacked pillows is in a bedroom with a chair,tv,data/processed/000000464358.jpg
+f392,465129,a person standing next to a metal pot holder in a kitchen,clock,data/processed/000000465129.jpg
+f393,465549,a pair of smiling young people play a wii game,vase,data/processed/000000465549.jpg
+f394,465822,a woman in white mans the camera that is recording the meeting,potted plant,data/processed/000000465822.jpg
+f395,466256,various foods are sitting on the plate with a fork,carrot,data/processed/000000466256.jpg
+f396,466567,a plastic tree with a doughnut hanging by a strip of red ribbon,donut,data/processed/000000466567.jpg
+f397,468245,the unmade bed has three pillows on it,bed,data/processed/000000468245.jpg
+f398,468965,a few people flying homemade kites in the center of some buildings,tie,data/processed/000000468965.jpg
+f399,469652,a close up of a giraffes head with a wooden wall in the background,giraffe,data/processed/000000469652.jpg
+f400,470773,a chef's display of ingredients and pastry creations,donut,data/processed/000000470773.jpg
+f401,475572,"there are is a picture of a couple, a beany baby bear, and pot of grass on a mantle",vase,data/processed/000000475572.jpg
+f402,475904,a swan in the water near a boat tied to a dock,bird,data/processed/000000475904.jpg
+f403,476258,a skateboarder demonstrates on his skateboard that has a large wheel in the back,skateboard,data/processed/000000476258.jpg
+f404,477441,an airplane pulled up to a gate on the tarmac,airplane,data/processed/000000477441.jpg
+f405,479953,a soccer playing getting ready to kick a ball during a game,sports ball,data/processed/000000479953.jpg
+f406,482719,a glass bowl filled with prunes and bananas,apple,data/processed/000000482719.jpg
+f407,484893,several sheep are in a pen as some kids stand next to it while one boy has his hand on one of the sheep's head,sheep,data/processed/000000484893.jpg
+f408,486040,an office with a couple of computers on a desk and a work ligt,mouse,data/processed/000000486040.jpg
+f409,486112,a elephant standing next to an enclosure getting washed,elephant,data/processed/000000486112.jpg
+f410,488385,the motorcycles are parked on the side of the building,motorcycle,data/processed/000000488385.jpg
+f411,488736,a building with a large clock on the outside,clock,data/processed/000000488736.jpg
+f412,490125,a group of birds in a bunch of puddles,truck,data/processed/000000490125.jpg
+f413,491071,a sleek modern bathroom design with square sinks,sink,data/processed/000000491071.jpg
+f414,491683,a grassy field with a solitary horse in the distance,train,data/processed/000000491683.jpg
+f415,492992,there is a bird standing on the back of the cow,cow,data/processed/000000492992.jpg
+f416,493864,a man in a wetsuit carries a surfboard on the beach,surfboard,data/processed/000000493864.jpg
+f417,495146,a train crosses as a bunch of gathered vehicles watch,train,data/processed/000000495146.jpg
+f418,499181,a black building that says first avenue and 7th street entry,stop sign,data/processed/000000499181.jpg
+f419,500663,a herd of cattle grazing on a lush green field,cow,data/processed/000000500663.jpg
+f420,500716,a man is wearing surgical type scissors as bifocal glasses,scissors,data/processed/000000500716.jpg
+f421,501368,a person wearing a towel is drying their hair with a hair dryer,hair drier,data/processed/000000501368.jpg
+f422,504000,an airplane is vintage and is on display,airplane,data/processed/000000504000.jpg
+f423,507235,"a bowl sitting on a plate with cucmbers, lettuce and meat in it",bowl,data/processed/000000507235.jpg
+f424,508370,two men standing next to a bike parked on a street corner,bicycle,data/processed/000000508370.jpg
+f425,509451,some adults and a child are in a photograph,tie,data/processed/000000509451.jpg
+f426,509699,a person is stiing on a couch watching tv,chair,data/processed/000000509699.jpg
+f427,510329,a man and woman that are standing next to rocks,umbrella,data/processed/000000510329.jpg
+f428,511076,there is a man sitting around many birds,bird,data/processed/000000511076.jpg
+f429,511999,two men in orange vests are next to a train,car,data/processed/000000511999.jpg
+f430,512476,a double sink with a bowl of food on the sink counter top,couch,data/processed/000000512476.jpg
+f431,512648,a cow in a field standing in the shade of a tree,cow,data/processed/000000512648.jpg
+f432,517687,two cell phones of differing quality are set side by side on a table,cell phone,data/processed/000000517687.jpg
+f433,520871,a pizza on a plate on a table with wine,fork,data/processed/000000520871.jpg
+f434,522889,"a black woman wearing white attire and shoes running on a tennis court,",chair,data/processed/000000522889.jpg
+f435,523175,a big bowl with some food inside of it,carrot,data/processed/000000523175.jpg
+f436,523194,there is a fire hydrant next to a red sign,stop sign,data/processed/000000523194.jpg
+f437,524280,a orange cat with green eyes and long whiskers,cat,data/processed/000000524280.jpg
+f438,527427,a female is talking on the phone and a laptop on a table,potted plant,data/processed/000000527427.jpg
+f439,527695,the broccoli platter in the dish is mostly eaten up,broccoli,data/processed/000000527695.jpg
+f440,528705,a stuffed animal with a smaller one on its back,person,data/processed/000000528705.jpg
+f441,529148,a person sitting on desk operating a laptop next to two other,mouse,data/processed/000000529148.jpg
+f442,530061,a child eats food from a bowl at a table,bowl,data/processed/000000530061.jpg
+f443,530146,a smothered beef sandwich is sided with pickles and slaw,knife,data/processed/000000530146.jpg
+f444,530975,a round outdoor courtyard table with a hotdog and a bag of chips on it,hot dog,data/processed/000000530975.jpg
+f445,532058,a small child laying on a bed drinking from a bottle,remote,data/processed/000000532058.jpg
+f446,532575,a dog with its face resting on the side of a boat,dog,data/processed/000000532575.jpg
+f447,534041,a woman feeds a toddler a hot dog while he holds a purple bottle,hot dog,data/processed/000000534041.jpg
+f448,534270,a couple equipped with umbrella hats taking a break from walking their dog on a bridge on a rainy day,boat,data/processed/000000534270.jpg
+f449,535156,a large elephant rests on a black pole,elephant,data/processed/000000535156.jpg
+f450,535608,some people sitting and standing on the beach,handbag,data/processed/000000535608.jpg
+f451,537991,a woman in a blue top with headphones and two cellphones,couch,data/processed/000000537991.jpg
+f452,539962,there are two people in the middle of the pool,frisbee,data/processed/000000539962.jpg
+f453,540280,it is a lighting rig setup by a photographer,book,data/processed/000000540280.jpg
+f454,540502,a kitchen that has a bunch of cabinets in it,toaster,data/processed/000000540502.jpg
+f455,540928,there is a room with distinctive things in the picture,cat,data/processed/000000540928.jpg
+f456,541291,there are several sinks and soap dispensers in the bathroom,sink,data/processed/000000541291.jpg
+f457,542423,a person sits on a park bench overlooking a large field,car,data/processed/000000542423.jpg
+f458,542776,a person holding a book with a bird sitting on the book,book,data/processed/000000542776.jpg
+f459,545100,a business man photographs a city with his cell phone,traffic light,data/processed/000000545100.jpg
+f460,546826,a pair of red scissors on top of a desk,scissors,data/processed/000000546826.jpg
+f461,547816,a view of a bathroom with the shower curtain open,sink,data/processed/000000547816.jpg
+f462,549390,a woman wearing a dress is riding a bike,bicycle,data/processed/000000549390.jpg
+f463,550691,double-decker buses in the street in residential area,tie,data/processed/000000550691.jpg
+f464,551304,a fancy toilet bowl with golden scroll work on it,toilet,data/processed/000000551304.jpg
+f465,551822,a sandwich and sauce on a white plate,sandwich,data/processed/000000551822.jpg
+f466,553221,man parasailing in the ocean by many other parasailers,kite,data/processed/000000553221.jpg
+f467,554579,three women wearing long dresses standing behind a dog,teddy bear,data/processed/000000554579.jpg
+f468,557172,a bathroom sink and mirror reflecting the shower and bathtub,bottle,data/processed/000000557172.jpg
+f469,558854,a variety of food on a table with a few drinks,bowl,data/processed/000000558854.jpg
+f470,559099,cows graze peacefully in a field with a dormant volcano in the distance,cow,data/processed/000000559099.jpg
+f471,560178,a person holding a bit vegetable in their left hand,carrot,data/processed/000000560178.jpg
+f472,560266,two adult bears play fight in the water,bear,data/processed/000000560266.jpg
+f473,560279,a toilet in a tiled stall with rainbow streaks around the room,toilet,data/processed/000000560279.jpg
+f474,560474,a car is shown covered in dental items at a fair,umbrella,data/processed/000000560474.jpg
+f475,562121,two zebras fighting in a cloud of dust,zebra,data/processed/000000562121.jpg
+f476,562207,three tourists pose for a picture next to an elephant,person,data/processed/000000562207.jpg
+f477,562818,a group of people in the snow with skis,snowboard,data/processed/000000562818.jpg
+f478,563267,two guys in an office walking towards the chalk board,remote,data/processed/000000563267.jpg
+f479,564091,a woman sitting next to a display on the ground of jewelry is talking on the phone,cell phone,data/processed/000000564091.jpg
+f480,564280,a dog is sitting on a couch by a remote,dog,data/processed/000000564280.jpg
+f481,564336,a man at a restaurant using his laptop,parking meter,data/processed/000000564336.jpg
+f482,565153,there is a stop sign and someone has vandalized the one beside it,parking meter,data/processed/000000565153.jpg
+f483,565776,white cabinets silver oven sink and refrigerator,apple,data/processed/000000565776.jpg
+f484,565877,a woman sitting on the couch with her laptop in the house,laptop,data/processed/000000565877.jpg
+f485,565989,large clock sitting on the side of a large building,clock,data/processed/000000565989.jpg
+f486,566282,a couple of guys are playing ball on a side walk,tie,data/processed/000000566282.jpg
+f487,568439,a man walking down a street past a double decker bus,handbag,data/processed/000000568439.jpg
+f488,568814,a man with a beard in a tie sits with his arms crossed,dining table,data/processed/000000568814.jpg
+f489,572678,a glass table sitting next to a couch and chair,wine glass,data/processed/000000572678.jpg
+f490,572900,a man is exiting the building and greeting someone,frisbee,data/processed/000000572900.jpg
+f491,573094,"a room with chair, bicycle, television and a christmas tree",potted plant,data/processed/000000573094.jpg
+f492,574520,a guy is showing his prowess while surfing the waves,surfboard,data/processed/000000574520.jpg
+f493,574810,an orange cat perched in a window watching outside,cat,data/processed/000000574810.jpg
+f494,575081,a small child that is playing a game on a video game console,tv,data/processed/000000575081.jpg
+f495,575187,a man feeding a giraffe through a metal fence,giraffe,data/processed/000000575187.jpg
+f496,575500,a large group of bananas still on the tree,banana,data/processed/000000575500.jpg
+f497,578236,a lizard and some bird sitting on some steps,bird,data/processed/000000578236.jpg
+f498,579091,small plate of food which includes small pieces of broccoli,broccoli,data/processed/000000579091.jpg
+f499,579307,a young boy who is holding a kite in his hands,kite,data/processed/000000579307.jpg
+f500,580294,a beautiful woman cooking food in a kitchen,toothbrush,data/processed/000000580294.jpg

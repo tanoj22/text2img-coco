@@ -1,13 +1,20 @@
-"""Pick 10 evaluation prompts from the COCO subset.
+"""Pick evaluation prompts from the COCO subset.
 
-Reads data/subset.csv and writes data/prompts.csv. Selection uses seed 42,
-keeps one row per COCO category, and prefers captions of 6 to 20 words that
-describe one clear main subject.
+Default: reads data/subset.csv and writes data/prompts.csv. Selection uses
+seed 42, keeps one row per COCO category, and prefers captions of 6 to 20
+words that describe one clear main subject.
+
+--fid: writes data/fid_prompts.csv, 500 captions for FID and Inception
+Score, sampled with seed 42 and stratified by category so the category mix
+matches the subset. Captions are not filtered, so the set reflects the real
+caption distribution. The other 1,500 real images are the FID reference.
 
 Usage (from the repo root):
     python src/make_prompts.py
+    python src/make_prompts.py --fid
 """
 
+import argparse
 import re
 import sys
 from pathlib import Path
@@ -17,6 +24,8 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parent.parent
 SUBSET_PATH = ROOT / "data" / "subset.csv"
 PROMPTS_PATH = ROOT / "data" / "prompts.csv"
+FID_PROMPTS_PATH = ROOT / "data" / "fid_prompts.csv"
+N_FID_PROMPTS = 500
 SEED = 42
 N_PROMPTS = 10
 MIN_WORDS = 6
@@ -144,7 +153,42 @@ def select_prompts(df: pd.DataFrame, n: int = N_PROMPTS, seed: int = SEED) -> pd
     })
 
 
+def select_fid_prompts(df: pd.DataFrame, n: int = N_FID_PROMPTS, seed: int = SEED) -> pd.DataFrame:
+    """n captions, stratified by category with seed 42, in subset order."""
+    from sklearn.model_selection import train_test_split
+
+    work = df.dropna(subset=REQUIRED_COLUMNS).reset_index(drop=True)
+    if len(work) <= n:
+        sys.exit(f"stopping: need more than {n} rows for a FID reference, found {len(work)}")
+    picks, _ = train_test_split(work, train_size=n, stratify=work["category"], random_state=seed)
+    picks = picks.sort_index().reset_index(drop=True)
+
+    return pd.DataFrame({
+        "prompt_id": [f"f{i:03d}" for i in range(1, len(picks) + 1)],
+        "image_id": picks["image_id"].astype(int),
+        "prompt": picks["caption"].astype(str).str.strip().tolist(),
+        "category": picks["category"].astype(str).tolist(),
+        "real_image_path": (
+            picks["processed_path"].astype(str).str.replace("\\", "/", regex=False).tolist()
+        ),
+    })
+
+
+def write_fid_prompts():
+    prompts = select_fid_prompts(load_subset())
+    FID_PROMPTS_PATH.parent.mkdir(parents=True, exist_ok=True)
+    prompts.to_csv(FID_PROMPTS_PATH, index=False)
+    counts = prompts["category"].value_counts()
+    print(f"wrote {len(prompts)} prompts to {FID_PROMPTS_PATH}")
+    print(f"  {counts.size} categories, {counts.min()} to {counts.max()} prompts each")
+
+
 def main():
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument("--fid", action="store_true", help="write data/fid_prompts.csv (500 prompts)")
+    if parser.parse_args().fid:
+        write_fid_prompts()
+        return
     prompts = select_prompts(load_subset())
     PROMPTS_PATH.parent.mkdir(parents=True, exist_ok=True)
     prompts.to_csv(PROMPTS_PATH, index=False)
