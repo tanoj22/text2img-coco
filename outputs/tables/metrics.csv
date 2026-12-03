@@ -1,0 +1,2 @@
+run,model,embedding,cfg,n_images,fid,fid_vs_real,is_mean,is_std,clip_mean,clip_vs_real,device
+real_coco,real COCO,,,500,79.075,0.0,16.489,1.846,30.751,0.0,cuda
