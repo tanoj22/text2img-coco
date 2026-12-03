@@ -1,1 +1,2 @@
 run,cfg,fid,is_mean,clip_mean
+ddim_s30_trailing_cfg7.5,7.5,93.186,17.103,31.286
