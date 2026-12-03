@@ -11,8 +11,8 @@ saved as <run folder>/<prompt_id>.png. FID compares them with the 1,500
 subset images that are not in the FID prompt set, so no reference image
 shares a caption with a generated one. The 500 real images for the same
 captions, scored the same way, give the best FID reachable at N = 500.
-Each run writes one CSV to outputs/fid_scores/ so teammates never edit the
-same file.
+Each run writes one CSV to outputs/fid_scores/ and its per-image CLIP
+scores to outputs/clip_per_image/, so teammates never edit the same file.
 
 Usage (from the repo root):
     python src/evaluate.py                       # CLIP baseline for data/prompts.csv
@@ -42,6 +42,7 @@ PROMPT_COLUMNS = ["prompt_id", "image_id", "prompt", "category", "real_image_pat
 SUBSET_PATH = ROOT / "data" / "subset.csv"
 FID_PROMPTS_PATH = ROOT / "data" / "fid_prompts.csv"
 FID_SCORES_DIR = ROOT / "outputs" / "fid_scores"
+CLIP_PER_IMAGE_DIR = ROOT / "outputs" / "clip_per_image"
 REAL_REFERENCE_RUN = "real_coco"
 IMAGE_SIZE = 512
 BATCH_SIZE = 50
@@ -240,8 +241,16 @@ def score_image_set(run: str, image_dir: str, image_paths: list, prompts: pd.Dat
     FID_SCORES_DIR.mkdir(parents=True, exist_ok=True)
     out = FID_SCORES_DIR / f"{run}.csv"
     row.to_csv(out, index=False)
+
+    # Per-image CLIP, for the per-category alignment analysis.
+    CLIP_PER_IMAGE_DIR.mkdir(parents=True, exist_ok=True)
+    per_image = prompts[["prompt_id", "category"]].copy()
+    per_image["clip_score"] = np.round(clips, 3)
+    per_image_out = CLIP_PER_IMAGE_DIR / f"{run}.csv"
+    per_image.to_csv(per_image_out, index=False)
+
     print(row.drop(columns=["image_dir"]).to_string(index=False))
-    print(f"wrote {out.relative_to(ROOT)}")
+    print(f"wrote {out.relative_to(ROOT)} and {per_image_out.relative_to(ROOT)}")
     return row
 
 
