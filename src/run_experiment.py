@@ -1,10 +1,12 @@
 """
 Run SD 1.5 generations over a prompt CSV and log every image.
 
-Milestone 3 runs (500 FID prompts, one folder per run):
-  python src/run_experiment.py --prompts data/fid_prompts.csv --run-name m3_baseline \
+Milestone 3 runs (500 FID prompts, one folder per run). Run names follow
+<scheduler>_s<steps>_<spacing>_cfg<scale>, plus "_penult" for penultimate-layer
+embeddings, because notebooks/evaluation.ipynb reads the settings from the name:
+  python src/run_experiment.py --prompts data/fid_prompts.csv --run-name ddim_s30_trailing_cfg7.5 \
       --scheduler ddim --steps 30 --spacing trailing --cfg 7.5
-  python src/run_experiment.py --prompts data/fid_prompts.csv --run-name m3_clipskip2 \
+  python src/run_experiment.py --prompts data/fid_prompts.csv --run-name ddim_s30_trailing_cfg7.5_penult \
       --scheduler ddim --steps 30 --spacing trailing --cfg 7.5 --embedding penultimate
 
 Milestone 2 usage still works unchanged:
