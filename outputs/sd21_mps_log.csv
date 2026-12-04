@@ -1,0 +1,501 @@
+prompt_id,prompt,seed,scheduler,steps,spacing,cfg,time_sec,clip_score,image_path
+f001,a woman standing in a kitchen by a window,42,ddim,30,trailing,7.5,16.518,,outputs/sd21_ddim_s30_trailing_cfg7.5/f001.png
+f002,"bedroom scene with a bookcase, blue comforter and window",42,ddim,30,trailing,7.5,16.064,,outputs/sd21_ddim_s30_trailing_cfg7.5/f002.png
+f003,"black and white of a person wearing a wetsuit standing on a surfboard and holding out a paddle, in a large body of water outside",42,ddim,30,trailing,7.5,16.039,,outputs/sd21_ddim_s30_trailing_cfg7.5/f003.png
+f004,an african woman is smiling above a large group of bananas,42,ddim,30,trailing,7.5,15.951,,outputs/sd21_ddim_s30_trailing_cfg7.5/f004.png
+f005,a red bricked building with a green door and graffiti,42,ddim,30,trailing,7.5,16.02,,outputs/sd21_ddim_s30_trailing_cfg7.5/f005.png
+f006,two women are imposing together as one holds her luggage,42,ddim,30,trailing,7.5,16.316,,outputs/sd21_ddim_s30_trailing_cfg7.5/f006.png
+f007,three zebra facing the camera in a field,42,ddim,30,trailing,7.5,16.726,,outputs/sd21_ddim_s30_trailing_cfg7.5/f007.png
+f008,a slice of chocolate cake is on a small plate,42,ddim,30,trailing,7.5,17.084,,outputs/sd21_ddim_s30_trailing_cfg7.5/f008.png
+f009,a steel truss bridge carries a roadway over a rail yard,42,ddim,30,trailing,7.5,16.888,,outputs/sd21_ddim_s30_trailing_cfg7.5/f009.png
+f010,a cat is playing with a computer mouse,42,ddim,30,trailing,7.5,16.785,,outputs/sd21_ddim_s30_trailing_cfg7.5/f010.png
+f011,a woman exercising a brown horse in a riding ring,42,ddim,30,trailing,7.5,17.167,,outputs/sd21_ddim_s30_trailing_cfg7.5/f011.png
+f012,the sheep is standing all alone on the rock,42,ddim,30,trailing,7.5,17.35,,outputs/sd21_ddim_s30_trailing_cfg7.5/f012.png
+f013,a yellow white and red bus lost a wheel,42,ddim,30,trailing,7.5,17.325,,outputs/sd21_ddim_s30_trailing_cfg7.5/f013.png
+f014,small parking lot of cars in front of a stone building,42,ddim,30,trailing,7.5,17.588,,outputs/sd21_ddim_s30_trailing_cfg7.5/f014.png
+f015,a view of a piece of broccoli with a person holding it,42,ddim,30,trailing,7.5,17.308,,outputs/sd21_ddim_s30_trailing_cfg7.5/f015.png
+f016,a woman with a tie smoking a cigarette with a big smile,42,ddim,30,trailing,7.5,17.216,,outputs/sd21_ddim_s30_trailing_cfg7.5/f016.png
+f017,a cabinet with some paint on top of it,42,ddim,30,trailing,7.5,17.199,,outputs/sd21_ddim_s30_trailing_cfg7.5/f017.png
+f018,a woman is standing and smiling as she holds a wine glass in front of a refrigerator,42,ddim,30,trailing,7.5,17.247,,outputs/sd21_ddim_s30_trailing_cfg7.5/f018.png
+f019,a variety of different vegetables and some strawberries,42,ddim,30,trailing,7.5,16.958,,outputs/sd21_ddim_s30_trailing_cfg7.5/f019.png
+f020,a young boy cutting a skate board shaped cake,42,ddim,30,trailing,7.5,16.972,,outputs/sd21_ddim_s30_trailing_cfg7.5/f020.png
+f021,a man is high in the air as he skateboards on the ramp,42,ddim,30,trailing,7.5,18.284,,outputs/sd21_ddim_s30_trailing_cfg7.5/f021.png
+f022,a white clock tower at the top of a tiled building,42,ddim,30,trailing,7.5,16.926,,outputs/sd21_ddim_s30_trailing_cfg7.5/f022.png
+f023,the refrigerator has a drink and a carton of eggs in it,42,ddim,30,trailing,7.5,16.467,,outputs/sd21_ddim_s30_trailing_cfg7.5/f023.png
+f024,"a room with a couch, table set with dinnerware and a television",42,ddim,30,trailing,7.5,16.541,,outputs/sd21_ddim_s30_trailing_cfg7.5/f024.png
+f025,kitchen with many old appliances and many pots and pans,42,ddim,30,trailing,7.5,16.637,,outputs/sd21_ddim_s30_trailing_cfg7.5/f025.png
+f026,man and woman doing a toast with a glass of wine,42,ddim,30,trailing,7.5,16.658,,outputs/sd21_ddim_s30_trailing_cfg7.5/f026.png
+f027,a man standing in a hallway with an umbrella and rain coming down,42,ddim,30,trailing,7.5,17.342,,outputs/sd21_ddim_s30_trailing_cfg7.5/f027.png
+f028,a little kid swinging a bat in a baseball game,42,ddim,30,trailing,7.5,17.218,,outputs/sd21_ddim_s30_trailing_cfg7.5/f028.png
+f029,a large dining room features wooden cabinets and a marble counter top,42,ddim,30,trailing,7.5,17.196,,outputs/sd21_ddim_s30_trailing_cfg7.5/f029.png
+f030,there is a tennis racket and a laptop on the floor,42,ddim,30,trailing,7.5,16.708,,outputs/sd21_ddim_s30_trailing_cfg7.5/f030.png
+f031,"a crowd of people sitting in a room, with a clock tower in front",42,ddim,30,trailing,7.5,16.456,,outputs/sd21_ddim_s30_trailing_cfg7.5/f031.png
+f032,someone demonstrating how a remote control toilet works,42,ddim,30,trailing,7.5,16.585,,outputs/sd21_ddim_s30_trailing_cfg7.5/f032.png
+f033,a person on dirt bike riding down a hill with mountains in background,42,ddim,30,trailing,7.5,16.036,,outputs/sd21_ddim_s30_trailing_cfg7.5/f033.png
+f034,a black and white photo of a desk with a keyboard and monitor,42,ddim,30,trailing,7.5,16.095,,outputs/sd21_ddim_s30_trailing_cfg7.5/f034.png
+f035,a member of a tennis doubles team just returned a volley,42,ddim,30,trailing,7.5,15.771,,outputs/sd21_ddim_s30_trailing_cfg7.5/f035.png
+f036,"a small room with a futon couch, a sewing machine on a table, and a flatscreen tv",42,ddim,30,trailing,7.5,16.023,,outputs/sd21_ddim_s30_trailing_cfg7.5/f036.png
+f037,a city has colorful buildings and signs among cars,42,ddim,30,trailing,7.5,15.843,,outputs/sd21_ddim_s30_trailing_cfg7.5/f037.png
+f038,a small childi is laying in a bed,42,ddim,30,trailing,7.5,15.836,,outputs/sd21_ddim_s30_trailing_cfg7.5/f038.png
+f039,teddy bear sitting on wicker chair with red cushion,42,ddim,30,trailing,7.5,15.974,,outputs/sd21_ddim_s30_trailing_cfg7.5/f039.png
+f040,an old airplane is flying through the sky,42,ddim,30,trailing,7.5,15.954,,outputs/sd21_ddim_s30_trailing_cfg7.5/f040.png
+f041,giraffes walking near water surrounded by a forest,42,ddim,30,trailing,7.5,16.357,,outputs/sd21_ddim_s30_trailing_cfg7.5/f041.png
+f042,a cat drinking from a sink faucet that was left running,42,ddim,30,trailing,7.5,16.063,,outputs/sd21_ddim_s30_trailing_cfg7.5/f042.png
+f043,bunches of bananas hanging from a fruit stand display,42,ddim,30,trailing,7.5,16.073,,outputs/sd21_ddim_s30_trailing_cfg7.5/f043.png
+f044,a couple of cars are driving down a city street,42,ddim,30,trailing,7.5,16.211,,outputs/sd21_ddim_s30_trailing_cfg7.5/f044.png
+f045,two children in a stroller among cars in a rental lot,42,ddim,30,trailing,7.5,16.061,,outputs/sd21_ddim_s30_trailing_cfg7.5/f045.png
+f046,a large bus driving down a road,42,ddim,30,trailing,7.5,16.126,,outputs/sd21_ddim_s30_trailing_cfg7.5/f046.png
+f047,a couple of monitors are on a desk,42,ddim,30,trailing,7.5,16.13,,outputs/sd21_ddim_s30_trailing_cfg7.5/f047.png
+f048,old baseball bats are turned into a seat,42,ddim,30,trailing,7.5,15.988,,outputs/sd21_ddim_s30_trailing_cfg7.5/f048.png
+f049,young females playing soccer on a green soccer field,42,ddim,30,trailing,7.5,15.952,,outputs/sd21_ddim_s30_trailing_cfg7.5/f049.png
+f050,three elephants in a cage at a green field,42,ddim,30,trailing,7.5,16.011,,outputs/sd21_ddim_s30_trailing_cfg7.5/f050.png
+f051,a toddler playing with a hairbrush in a living room,42,ddim,30,trailing,7.5,16.224,,outputs/sd21_ddim_s30_trailing_cfg7.5/f051.png
+f052,the ump and baseball players on the field,42,ddim,30,trailing,7.5,15.944,,outputs/sd21_ddim_s30_trailing_cfg7.5/f052.png
+f053,a girl that is on a tennis court with a racket,42,ddim,30,trailing,7.5,16.346,,outputs/sd21_ddim_s30_trailing_cfg7.5/f053.png
+f054,a woman is holding a slice of red and white cake,42,ddim,30,trailing,7.5,16.216,,outputs/sd21_ddim_s30_trailing_cfg7.5/f054.png
+f055,a batch of bread slices sitting on a plate,42,ddim,30,trailing,7.5,16.328,,outputs/sd21_ddim_s30_trailing_cfg7.5/f055.png
+f056,baseball players getting paid to play a game,42,ddim,30,trailing,7.5,16.482,,outputs/sd21_ddim_s30_trailing_cfg7.5/f056.png
+f057,chefs and cooks are preparing meals in a restaurant kichen,42,ddim,30,trailing,7.5,16.268,,outputs/sd21_ddim_s30_trailing_cfg7.5/f057.png
+f058,"a whimsical artistic toaster has eyes, a mouth, a nose, spoon feet, spoon ears, and a mixing beater tail",42,ddim,30,trailing,7.5,16.557,,outputs/sd21_ddim_s30_trailing_cfg7.5/f058.png
+f059,a man wearing a collar shirt with a blue tie,42,ddim,30,trailing,7.5,16.549,,outputs/sd21_ddim_s30_trailing_cfg7.5/f059.png
+f060,a group of people sitting at a table next to a traffic filled street,42,ddim,30,trailing,7.5,16.837,,outputs/sd21_ddim_s30_trailing_cfg7.5/f060.png
+f061,two people at a table eating doughnuts and drinking milk,42,ddim,30,trailing,7.5,16.204,,outputs/sd21_ddim_s30_trailing_cfg7.5/f061.png
+f062,lavender flowers are in flower pot on a windowsill,42,ddim,30,trailing,7.5,16.676,,outputs/sd21_ddim_s30_trailing_cfg7.5/f062.png
+f063,a boy asleep with a cell phone on his face,42,ddim,30,trailing,7.5,16.206,,outputs/sd21_ddim_s30_trailing_cfg7.5/f063.png
+f064,a person standing in a forest using a cell phone,42,ddim,30,trailing,7.5,16.155,,outputs/sd21_ddim_s30_trailing_cfg7.5/f064.png
+f065,a double decker bus that is parked in front of a big building,42,ddim,30,trailing,7.5,16.289,,outputs/sd21_ddim_s30_trailing_cfg7.5/f065.png
+f066,these two cats are playing in a room that has a large tv and a laptop computer,42,ddim,30,trailing,7.5,16.37,,outputs/sd21_ddim_s30_trailing_cfg7.5/f066.png
+f067,the cramped interior of a passenger ship's kitchen,42,ddim,30,trailing,7.5,16.226,,outputs/sd21_ddim_s30_trailing_cfg7.5/f067.png
+f068,a blue fire hydrant in a clearing of trees,42,ddim,30,trailing,7.5,16.34,,outputs/sd21_ddim_s30_trailing_cfg7.5/f068.png
+f069,a person is getting ready to hit a tennis ball,42,ddim,30,trailing,7.5,16.481,,outputs/sd21_ddim_s30_trailing_cfg7.5/f069.png
+f070,a woman holding an umbrella while standing on top of a wooden deck,42,ddim,30,trailing,7.5,16.409,,outputs/sd21_ddim_s30_trailing_cfg7.5/f070.png
+f071,a hand holding a knife and about to cut a large birthday cake,42,ddim,30,trailing,7.5,17.133,,outputs/sd21_ddim_s30_trailing_cfg7.5/f071.png
+f072,a cat laying on top of a striped chair,42,ddim,30,trailing,7.5,16.128,,outputs/sd21_ddim_s30_trailing_cfg7.5/f072.png
+f073,young man swinging a tennis racket on a tennis court,42,ddim,30,trailing,7.5,16.098,,outputs/sd21_ddim_s30_trailing_cfg7.5/f073.png
+f074,a fire hydrant sits by itself in front of a business,42,ddim,30,trailing,7.5,15.991,,outputs/sd21_ddim_s30_trailing_cfg7.5/f074.png
+f075,a bowl of tomato soup with two grilled cheese sandwiches on a plate,42,ddim,30,trailing,7.5,16.366,,outputs/sd21_ddim_s30_trailing_cfg7.5/f075.png
+f076,a woman posing in front of a sculpture at a bar,42,ddim,30,trailing,7.5,16.221,,outputs/sd21_ddim_s30_trailing_cfg7.5/f076.png
+f077,a man in red jacket and shorts in a batting cage,42,ddim,30,trailing,7.5,16.236,,outputs/sd21_ddim_s30_trailing_cfg7.5/f077.png
+f078,an empty bathroom with blue walls on the lights on,42,ddim,30,trailing,7.5,16.029,,outputs/sd21_ddim_s30_trailing_cfg7.5/f078.png
+f079,a baby girl chews on a stick with a teddy bear in hand,42,ddim,30,trailing,7.5,16.055,,outputs/sd21_ddim_s30_trailing_cfg7.5/f079.png
+f080,a half broccoli half cheese pizza that needs to be cooked,42,ddim,30,trailing,7.5,16.278,,outputs/sd21_ddim_s30_trailing_cfg7.5/f080.png
+f081,a boy on a bike watches a boy on a skateboard go over a ramp,42,ddim,30,trailing,7.5,16.603,,outputs/sd21_ddim_s30_trailing_cfg7.5/f081.png
+f082,three people try to guide a horse into a trailer,42,ddim,30,trailing,7.5,16.898,,outputs/sd21_ddim_s30_trailing_cfg7.5/f082.png
+f083,a jet is towed down the tarmac on a dreary gray day,42,ddim,30,trailing,7.5,16.904,,outputs/sd21_ddim_s30_trailing_cfg7.5/f083.png
+f084,a plane is flying in a blue cloudy sky,42,ddim,30,trailing,7.5,16.358,,outputs/sd21_ddim_s30_trailing_cfg7.5/f084.png
+f085,two people sitting on a motorcycle in the street next to a beach,42,ddim,30,trailing,7.5,16.727,,outputs/sd21_ddim_s30_trailing_cfg7.5/f085.png
+f086,"a salad is in a red container and has lettuce, tomatoes and bits of carrots in it",42,ddim,30,trailing,7.5,16.565,,outputs/sd21_ddim_s30_trailing_cfg7.5/f086.png
+f087,a person rising a skate board in a lot,42,ddim,30,trailing,7.5,16.978,,outputs/sd21_ddim_s30_trailing_cfg7.5/f087.png
+f088,a man is skiing on a bridge with snow,42,ddim,30,trailing,7.5,17.059,,outputs/sd21_ddim_s30_trailing_cfg7.5/f088.png
+f089,a stop light that is next to some trees and grass,42,ddim,30,trailing,7.5,16.676,,outputs/sd21_ddim_s30_trailing_cfg7.5/f089.png
+f090,a plane pulled up to a gate with the jet bridge out,42,ddim,30,trailing,7.5,16.3,,outputs/sd21_ddim_s30_trailing_cfg7.5/f090.png
+f091,an old oven left outside in the garbage,42,ddim,30,trailing,7.5,16.163,,outputs/sd21_ddim_s30_trailing_cfg7.5/f091.png
+f092,modern bathroom with two sinks a toilet and a shower,42,ddim,30,trailing,7.5,16.757,,outputs/sd21_ddim_s30_trailing_cfg7.5/f092.png
+f093,a couple is sitting at a table eating pizza,42,ddim,30,trailing,7.5,16.458,,outputs/sd21_ddim_s30_trailing_cfg7.5/f093.png
+f094,"a large pizza is shown on a table, with bottles and glasses of wine",42,ddim,30,trailing,7.5,16.494,,outputs/sd21_ddim_s30_trailing_cfg7.5/f094.png
+f095,a bowl with a bunch of food in it sitting on a table,42,ddim,30,trailing,7.5,16.328,,outputs/sd21_ddim_s30_trailing_cfg7.5/f095.png
+f096,a young girl standing on a grate with a racket,42,ddim,30,trailing,7.5,16.779,,outputs/sd21_ddim_s30_trailing_cfg7.5/f096.png
+f097,a baseball player swinging a bat at a ball,42,ddim,30,trailing,7.5,16.548,,outputs/sd21_ddim_s30_trailing_cfg7.5/f097.png
+f098,"a young asian woman model sitting on a folding chair in a sleeveless dress, high heels and holding an umbrella",42,ddim,30,trailing,7.5,19.364,,outputs/sd21_ddim_s30_trailing_cfg7.5/f098.png
+f099,a yellow and blue bus is on a busy street,42,ddim,30,trailing,7.5,19.644,,outputs/sd21_ddim_s30_trailing_cfg7.5/f099.png
+f100,a dog is looking out the window of a yellow truck,42,ddim,30,trailing,7.5,16.815,,outputs/sd21_ddim_s30_trailing_cfg7.5/f100.png
+f101,a couple of men playing a game of frisbee,42,ddim,30,trailing,7.5,17.004,,outputs/sd21_ddim_s30_trailing_cfg7.5/f101.png
+f102,a tennis player prepares to serve the ball,42,ddim,30,trailing,7.5,15.941,,outputs/sd21_ddim_s30_trailing_cfg7.5/f102.png
+f103,several surfboards standing in a row on the beach,42,ddim,30,trailing,7.5,16.268,,outputs/sd21_ddim_s30_trailing_cfg7.5/f103.png
+f104,"a waffle with syrup, a scoop of ice cream, and sliced strawberries and bananas on a plate",42,ddim,30,trailing,7.5,33.505,,outputs/sd21_ddim_s30_trailing_cfg7.5/f104.png
+f105,a picture of cooked fish in a tray,42,ddim,30,trailing,7.5,18.747,,outputs/sd21_ddim_s30_trailing_cfg7.5/f105.png
+f106,a young man sitting on top of a white bench,42,ddim,30,trailing,7.5,17.456,,outputs/sd21_ddim_s30_trailing_cfg7.5/f106.png
+f107,a young man wearing a tie and sunglasses is looking away,42,ddim,30,trailing,7.5,17.758,,outputs/sd21_ddim_s30_trailing_cfg7.5/f107.png
+f108,batter taking swing at ball at home plate during sanctioned game,42,ddim,30,trailing,7.5,16.84,,outputs/sd21_ddim_s30_trailing_cfg7.5/f108.png
+f109,a small dog laying on a bed next to a laptop computer,42,ddim,30,trailing,7.5,16.656,,outputs/sd21_ddim_s30_trailing_cfg7.5/f109.png
+f110,a lap top sits on a small desk with jars and candles around it,42,ddim,30,trailing,7.5,16.621,,outputs/sd21_ddim_s30_trailing_cfg7.5/f110.png
+f111,a man is cooking in an outdoor state of the art commercial looking oven in the midst of a farm,42,ddim,30,trailing,7.5,16.679,,outputs/sd21_ddim_s30_trailing_cfg7.5/f111.png
+f112,a group of cows in a fenced in area,42,ddim,30,trailing,7.5,16.724,,outputs/sd21_ddim_s30_trailing_cfg7.5/f112.png
+f113,bald man making a face and pursing lips looking at orange,42,ddim,30,trailing,7.5,16.618,,outputs/sd21_ddim_s30_trailing_cfg7.5/f113.png
+f114,an image of a dog playing with a frisbee,42,ddim,30,trailing,7.5,16.749,,outputs/sd21_ddim_s30_trailing_cfg7.5/f114.png
+f115,slices of food are arranged around food piled on a plate,42,ddim,30,trailing,7.5,16.841,,outputs/sd21_ddim_s30_trailing_cfg7.5/f115.png
+f116,a woman dressed in english riding clothes rides a horse,42,ddim,30,trailing,7.5,16.685,,outputs/sd21_ddim_s30_trailing_cfg7.5/f116.png
+f117,a couple of boats sitting on top of a body of water,42,ddim,30,trailing,7.5,17.114,,outputs/sd21_ddim_s30_trailing_cfg7.5/f117.png
+f118,a piece of roast meat with walnuts and mushrooms on a serving plate,42,ddim,30,trailing,7.5,17.016,,outputs/sd21_ddim_s30_trailing_cfg7.5/f118.png
+f119,a yellow fire hydrant with an angry face drawn on it,42,ddim,30,trailing,7.5,16.988,,outputs/sd21_ddim_s30_trailing_cfg7.5/f119.png
+f120,woman carrying a bunch of bananas on top of her hat,42,ddim,30,trailing,7.5,16.99,,outputs/sd21_ddim_s30_trailing_cfg7.5/f120.png
+f121,black and white picture with a single red bus and a crowd of people lining the streets,42,ddim,30,trailing,7.5,16.924,,outputs/sd21_ddim_s30_trailing_cfg7.5/f121.png
+f122,a person on skis going down a mountain slope,42,ddim,30,trailing,7.5,16.978,,outputs/sd21_ddim_s30_trailing_cfg7.5/f122.png
+f123,a woman holding an umbrella whiile standing by a counter,42,ddim,30,trailing,7.5,16.877,,outputs/sd21_ddim_s30_trailing_cfg7.5/f123.png
+f124,a plate of food at the table with meat,42,ddim,30,trailing,7.5,17.027,,outputs/sd21_ddim_s30_trailing_cfg7.5/f124.png
+f125,an elephant walking alone in a grassy area,42,ddim,30,trailing,7.5,16.995,,outputs/sd21_ddim_s30_trailing_cfg7.5/f125.png
+f126,a wall has many different clocks on display,42,ddim,30,trailing,7.5,16.916,,outputs/sd21_ddim_s30_trailing_cfg7.5/f126.png
+f127,a clock tower by street next to cars at night,42,ddim,30,trailing,7.5,16.898,,outputs/sd21_ddim_s30_trailing_cfg7.5/f127.png
+f128,several people at a gathering where there is food present,42,ddim,30,trailing,7.5,16.902,,outputs/sd21_ddim_s30_trailing_cfg7.5/f128.png
+f129,a split photo of a person standing on a street corner,42,ddim,30,trailing,7.5,16.854,,outputs/sd21_ddim_s30_trailing_cfg7.5/f129.png
+f130,a pair of zebra's leaning over eating grass in a field,42,ddim,30,trailing,7.5,16.82,,outputs/sd21_ddim_s30_trailing_cfg7.5/f130.png
+f131,a person sitting at a desk with a monitor and keyboard,42,ddim,30,trailing,7.5,16.775,,outputs/sd21_ddim_s30_trailing_cfg7.5/f131.png
+f132,a man holding his face next to a picture on a television screen while holding a game controller,42,ddim,30,trailing,7.5,16.896,,outputs/sd21_ddim_s30_trailing_cfg7.5/f132.png
+f133,a long wooden restaurant table surrounded by people seated,42,ddim,30,trailing,7.5,16.852,,outputs/sd21_ddim_s30_trailing_cfg7.5/f133.png
+f134,black and yellow bird with colorful beak sitting on a branch,42,ddim,30,trailing,7.5,16.602,,outputs/sd21_ddim_s30_trailing_cfg7.5/f134.png
+f135,a woman is pulling luggage on to a sidewalk near a fire hydrant,42,ddim,30,trailing,7.5,16.786,,outputs/sd21_ddim_s30_trailing_cfg7.5/f135.png
+f136,a dog laying in a room near a television and dresser,42,ddim,30,trailing,7.5,16.747,,outputs/sd21_ddim_s30_trailing_cfg7.5/f136.png
+f137,three elephants reaching over a metal fence with their trunks,42,ddim,30,trailing,7.5,16.688,,outputs/sd21_ddim_s30_trailing_cfg7.5/f137.png
+f138,a very thick pizza is on a plate with one piece taken,42,ddim,30,trailing,7.5,16.68,,outputs/sd21_ddim_s30_trailing_cfg7.5/f138.png
+f139,"a faded stop sign with two street signs above, in a rural area",42,ddim,30,trailing,7.5,16.732,,outputs/sd21_ddim_s30_trailing_cfg7.5/f139.png
+f140,"a simple lunch includes a coffee drink, fruit and a sandwich wrap",42,ddim,30,trailing,7.5,16.619,,outputs/sd21_ddim_s30_trailing_cfg7.5/f140.png
+f141,a white plate topped with two pieces of food next to white dishes,42,ddim,30,trailing,7.5,16.665,,outputs/sd21_ddim_s30_trailing_cfg7.5/f141.png
+f142,a transit bus riding through a city street at night,42,ddim,30,trailing,7.5,16.686,,outputs/sd21_ddim_s30_trailing_cfg7.5/f142.png
+f143,a couple of people skateboarding in a graffiti filled area,42,ddim,30,trailing,7.5,16.792,,outputs/sd21_ddim_s30_trailing_cfg7.5/f143.png
+f144,"plate full of cooked carrots, potatoes, and other vegetables",42,ddim,30,trailing,7.5,16.607,,outputs/sd21_ddim_s30_trailing_cfg7.5/f144.png
+f145,very tall clock behind wooden fence in residential area,42,ddim,30,trailing,7.5,16.654,,outputs/sd21_ddim_s30_trailing_cfg7.5/f145.png
+f146,a person they sitting down in a chair,42,ddim,30,trailing,7.5,16.555,,outputs/sd21_ddim_s30_trailing_cfg7.5/f146.png
+f147,man pouring different types of win into drinking glasses,42,ddim,30,trailing,7.5,16.755,,outputs/sd21_ddim_s30_trailing_cfg7.5/f147.png
+f148,three people sitting side by side in a canoe with tow paddling and the middle person holding up an umbrella,42,ddim,30,trailing,7.5,16.649,,outputs/sd21_ddim_s30_trailing_cfg7.5/f148.png
+f149,a woman walking on a cross walk with cars driving on it,42,ddim,30,trailing,7.5,16.576,,outputs/sd21_ddim_s30_trailing_cfg7.5/f149.png
+f150,a close-up of a plate of food containing meat and beans,42,ddim,30,trailing,7.5,16.526,,outputs/sd21_ddim_s30_trailing_cfg7.5/f150.png
+f151,a small brown dog curled up in sleep,42,ddim,30,trailing,7.5,16.551,,outputs/sd21_ddim_s30_trailing_cfg7.5/f151.png
+f152,there is a piece of cake on a plate with decorations on it,42,ddim,30,trailing,7.5,16.485,,outputs/sd21_ddim_s30_trailing_cfg7.5/f152.png
+f153,coffee with a bagel on a table nearby,42,ddim,30,trailing,7.5,16.45,,outputs/sd21_ddim_s30_trailing_cfg7.5/f153.png
+f154,a surfer looks tiny while surfing in the ocean,42,ddim,30,trailing,7.5,16.438,,outputs/sd21_ddim_s30_trailing_cfg7.5/f154.png
+f155,the many zebra are running in different directions,42,ddim,30,trailing,7.5,16.414,,outputs/sd21_ddim_s30_trailing_cfg7.5/f155.png
+f156,a bear is coming out of the water and onto the rocks,42,ddim,30,trailing,7.5,16.44,,outputs/sd21_ddim_s30_trailing_cfg7.5/f156.png
+f157,the large bathroom has four sinks and a chandelier,42,ddim,30,trailing,7.5,16.429,,outputs/sd21_ddim_s30_trailing_cfg7.5/f157.png
+f158,a table and chairs in a small kitchen,42,ddim,30,trailing,7.5,16.418,,outputs/sd21_ddim_s30_trailing_cfg7.5/f158.png
+f159,players and a referee playing on a football field,42,ddim,30,trailing,7.5,16.365,,outputs/sd21_ddim_s30_trailing_cfg7.5/f159.png
+f160,a baseball player swings their bat at a ball,42,ddim,30,trailing,7.5,16.435,,outputs/sd21_ddim_s30_trailing_cfg7.5/f160.png
+f161,someone holding a half eaten banana in their hand,42,ddim,30,trailing,7.5,16.386,,outputs/sd21_ddim_s30_trailing_cfg7.5/f161.png
+f162,"a female equestrian on a brown horse, jumping over a double hurdle",42,ddim,30,trailing,7.5,16.279,,outputs/sd21_ddim_s30_trailing_cfg7.5/f162.png
+f163,a crowd of people with umbrellas on a street,42,ddim,30,trailing,7.5,16.277,,outputs/sd21_ddim_s30_trailing_cfg7.5/f163.png
+f164,people are wearing helmets standing next to bikes in the woods,42,ddim,30,trailing,7.5,16.219,,outputs/sd21_ddim_s30_trailing_cfg7.5/f164.png
+f165,a women with several piercings looking at her cell phone,42,ddim,30,trailing,7.5,16.235,,outputs/sd21_ddim_s30_trailing_cfg7.5/f165.png
+f166,a red bicycle leaned against a red stucco building with a graffiti covered door,42,ddim,30,trailing,7.5,16.204,,outputs/sd21_ddim_s30_trailing_cfg7.5/f166.png
+f167,a brown bear shaking the water off his body,42,ddim,30,trailing,7.5,16.166,,outputs/sd21_ddim_s30_trailing_cfg7.5/f167.png
+f168,the man is giving a thumbs up while on his phone,42,ddim,30,trailing,7.5,16.222,,outputs/sd21_ddim_s30_trailing_cfg7.5/f168.png
+f169,two people on skies on a snowy mountain slope,42,ddim,30,trailing,7.5,16.403,,outputs/sd21_ddim_s30_trailing_cfg7.5/f169.png
+f170,an old bus makes its way through an intersection of traffic,42,ddim,30,trailing,7.5,16.315,,outputs/sd21_ddim_s30_trailing_cfg7.5/f170.png
+f171,a large white stuffed bear sits on a trash can,42,ddim,30,trailing,7.5,16.205,,outputs/sd21_ddim_s30_trailing_cfg7.5/f171.png
+f172,a table holding a white gown with peas and broccoli in it,42,ddim,30,trailing,7.5,16.192,,outputs/sd21_ddim_s30_trailing_cfg7.5/f172.png
+f173,a man choosing condiments at a hotdog stand,42,ddim,30,trailing,7.5,16.154,,outputs/sd21_ddim_s30_trailing_cfg7.5/f173.png
+f174,a couple of people sitting in chairs under an umbrella,42,ddim,30,trailing,7.5,16.163,,outputs/sd21_ddim_s30_trailing_cfg7.5/f174.png
+f175,a person sitting inside of an empty refrigerator,42,ddim,30,trailing,7.5,16.121,,outputs/sd21_ddim_s30_trailing_cfg7.5/f175.png
+f176,road is littered with old cars and some wrecked trucks with a lone red and white stop sign at a grassy lot,42,ddim,30,trailing,7.5,16.336,,outputs/sd21_ddim_s30_trailing_cfg7.5/f176.png
+f177,a large dog is tied up to a fire hydrant,42,ddim,30,trailing,7.5,16.19,,outputs/sd21_ddim_s30_trailing_cfg7.5/f177.png
+f178,a blurry black an white image of a girl laying down,42,ddim,30,trailing,7.5,16.225,,outputs/sd21_ddim_s30_trailing_cfg7.5/f178.png
+f179,a white and yellow train traveling down a road next to a red motorcycle,42,ddim,30,trailing,7.5,16.16,,outputs/sd21_ddim_s30_trailing_cfg7.5/f179.png
+f180,a woman is sitting on a bench and is eating something,42,ddim,30,trailing,7.5,16.128,,outputs/sd21_ddim_s30_trailing_cfg7.5/f180.png
+f181,a bike parked up against a fence with a bag over it's seat,42,ddim,30,trailing,7.5,16.109,,outputs/sd21_ddim_s30_trailing_cfg7.5/f181.png
+f182,a man standing in front of a mirror in a room,42,ddim,30,trailing,7.5,16.102,,outputs/sd21_ddim_s30_trailing_cfg7.5/f182.png
+f183,a bear sitting in the grass surrounded by five vultures,42,ddim,30,trailing,7.5,16.266,,outputs/sd21_ddim_s30_trailing_cfg7.5/f183.png
+f184,a row of parking meters on a curb side,42,ddim,30,trailing,7.5,16.32,,outputs/sd21_ddim_s30_trailing_cfg7.5/f184.png
+f185,a cat stands with its paws against a desk,42,ddim,30,trailing,7.5,16.139,,outputs/sd21_ddim_s30_trailing_cfg7.5/f185.png
+f186,some people and a woman in a pink shirt and a yellow frisbee,42,ddim,30,trailing,7.5,16.148,,outputs/sd21_ddim_s30_trailing_cfg7.5/f186.png
+f187,a dog laying in the back of a moving truck,42,ddim,30,trailing,7.5,16.167,,outputs/sd21_ddim_s30_trailing_cfg7.5/f187.png
+f188,a person hanging paper kites to a wire,42,ddim,30,trailing,7.5,16.063,,outputs/sd21_ddim_s30_trailing_cfg7.5/f188.png
+f189,a plate of food is sitting on a red clothe,42,ddim,30,trailing,7.5,16.333,,outputs/sd21_ddim_s30_trailing_cfg7.5/f189.png
+f190,a group of people flying kites of a lush green field,42,ddim,30,trailing,7.5,17.104,,outputs/sd21_ddim_s30_trailing_cfg7.5/f190.png
+f191,a man holding two plates of food while smiling,42,ddim,30,trailing,7.5,17.108,,outputs/sd21_ddim_s30_trailing_cfg7.5/f191.png
+f192,two toothbrushes each in a glass on the sink,42,ddim,30,trailing,7.5,16.825,,outputs/sd21_ddim_s30_trailing_cfg7.5/f192.png
+f193,a plate of pastry on a wood table and a glass of drink,42,ddim,30,trailing,7.5,16.724,,outputs/sd21_ddim_s30_trailing_cfg7.5/f193.png
+f194,bedroom scene of bed with laptop computer on the side,42,ddim,30,trailing,7.5,16.946,,outputs/sd21_ddim_s30_trailing_cfg7.5/f194.png
+f195,a young woman standing in the kitchen pours from a large measuring cup,42,ddim,30,trailing,7.5,16.865,,outputs/sd21_ddim_s30_trailing_cfg7.5/f195.png
+f196,the kitchen is white with brown counter tops and a white fridge,42,ddim,30,trailing,7.5,16.847,,outputs/sd21_ddim_s30_trailing_cfg7.5/f196.png
+f197,the adult giraffe is standing near a metal fence,42,ddim,30,trailing,7.5,16.82,,outputs/sd21_ddim_s30_trailing_cfg7.5/f197.png
+f198,this is a double-decker bus shown in a tropical area,42,ddim,30,trailing,7.5,16.835,,outputs/sd21_ddim_s30_trailing_cfg7.5/f198.png
+f199,the zebra is standing in the field with another zebra laying down in the background,42,ddim,30,trailing,7.5,16.705,,outputs/sd21_ddim_s30_trailing_cfg7.5/f199.png
+f200,a sandwich with some strawberry yogurt and orange juice,42,ddim,30,trailing,7.5,16.779,,outputs/sd21_ddim_s30_trailing_cfg7.5/f200.png
+f201,a horse and a lama are standing next to each other,42,ddim,30,trailing,7.5,16.903,,outputs/sd21_ddim_s30_trailing_cfg7.5/f201.png
+f202,a conveyor belt with a lot of donuts getting fried up,42,ddim,30,trailing,7.5,16.715,,outputs/sd21_ddim_s30_trailing_cfg7.5/f202.png
+f203,a yellow dog runs to grab a yellow frisbee in the grass,42,ddim,30,trailing,7.5,16.967,,outputs/sd21_ddim_s30_trailing_cfg7.5/f203.png
+f204,people getting on a public bus at night,42,ddim,30,trailing,7.5,16.806,,outputs/sd21_ddim_s30_trailing_cfg7.5/f204.png
+f205,a silver pan topped with pepperoni pizza on a table,42,ddim,30,trailing,7.5,17.113,,outputs/sd21_ddim_s30_trailing_cfg7.5/f205.png
+f206,a woman holds a dryer in a bathroom,42,ddim,30,trailing,7.5,17.06,,outputs/sd21_ddim_s30_trailing_cfg7.5/f206.png
+f207,a close up of a baseball player holding a glove on the field,42,ddim,30,trailing,7.5,16.898,,outputs/sd21_ddim_s30_trailing_cfg7.5/f207.png
+f208,an elephant that is using it's own trunk to touch a tree trunk,42,ddim,30,trailing,7.5,16.962,,outputs/sd21_ddim_s30_trailing_cfg7.5/f208.png
+f209,a man in a wheel chair who is holding a baseball bat,42,ddim,30,trailing,7.5,16.703,,outputs/sd21_ddim_s30_trailing_cfg7.5/f209.png
+f210,three over easy cooked eggs with fried potatoes,42,ddim,30,trailing,7.5,16.766,,outputs/sd21_ddim_s30_trailing_cfg7.5/f210.png
+f211,a counter topped with a large white frosted cake sitting next to small pastry,42,ddim,30,trailing,7.5,16.834,,outputs/sd21_ddim_s30_trailing_cfg7.5/f211.png
+f212,a female tennis player lifting up her skirt,42,ddim,30,trailing,7.5,16.91,,outputs/sd21_ddim_s30_trailing_cfg7.5/f212.png
+f213,a couple of people that are biking down a road,42,ddim,30,trailing,7.5,16.935,,outputs/sd21_ddim_s30_trailing_cfg7.5/f213.png
+f214,a surfer flies off the crest of a wave,42,ddim,30,trailing,7.5,16.811,,outputs/sd21_ddim_s30_trailing_cfg7.5/f214.png
+f215,people sit and walk around a large hotel parking lot,42,ddim,30,trailing,7.5,16.824,,outputs/sd21_ddim_s30_trailing_cfg7.5/f215.png
+f216,a large bird perched on top of a stick near a window,42,ddim,30,trailing,7.5,16.774,,outputs/sd21_ddim_s30_trailing_cfg7.5/f216.png
+f217,a family holding umbrellas at a backyard barbecue,42,ddim,30,trailing,7.5,16.815,,outputs/sd21_ddim_s30_trailing_cfg7.5/f217.png
+f218,a bridge and groom cutting their wedding cake that has fruit on top,42,ddim,30,trailing,7.5,16.827,,outputs/sd21_ddim_s30_trailing_cfg7.5/f218.png
+f219,a baseball bat is in a window looking out over the street,42,ddim,30,trailing,7.5,17.008,,outputs/sd21_ddim_s30_trailing_cfg7.5/f219.png
+f220,horse in fenced pasture with others grazing on grasses,42,ddim,30,trailing,7.5,16.958,,outputs/sd21_ddim_s30_trailing_cfg7.5/f220.png
+f221,woman talking on cell phone on sidewalk with pedestrians nearby,42,ddim,30,trailing,7.5,16.84,,outputs/sd21_ddim_s30_trailing_cfg7.5/f221.png
+f222,an old refrigerator sitting in a room,42,ddim,30,trailing,7.5,16.794,,outputs/sd21_ddim_s30_trailing_cfg7.5/f222.png
+f223,man sitting at a table holding eating utensils in his hands over his food,42,ddim,30,trailing,7.5,16.949,,outputs/sd21_ddim_s30_trailing_cfg7.5/f223.png
+f224,there are two people working to cook a pizza,42,ddim,30,trailing,7.5,16.883,,outputs/sd21_ddim_s30_trailing_cfg7.5/f224.png
+f225,two people standing side by side smiling and one wearing a tie,42,ddim,30,trailing,7.5,16.867,,outputs/sd21_ddim_s30_trailing_cfg7.5/f225.png
+f226,a giraffe in the display at the zoo,42,ddim,30,trailing,7.5,17.05,,outputs/sd21_ddim_s30_trailing_cfg7.5/f226.png
+f227,a group of oranges are sitting in the bowl,42,ddim,30,trailing,7.5,17.056,,outputs/sd21_ddim_s30_trailing_cfg7.5/f227.png
+f228,a living room set is displayed next to a large window with a view of a wooded area,42,ddim,30,trailing,7.5,17.064,,outputs/sd21_ddim_s30_trailing_cfg7.5/f228.png
+f229,a vintage army motorcycle is shown on display,42,ddim,30,trailing,7.5,16.98,,outputs/sd21_ddim_s30_trailing_cfg7.5/f229.png
+f230,this is a mulicolored stripe sun umbrella near a palm tree,42,ddim,30,trailing,7.5,17.009,,outputs/sd21_ddim_s30_trailing_cfg7.5/f230.png
+f231,a man eating pizza from pizza boxes on top of tables,42,ddim,30,trailing,7.5,16.811,,outputs/sd21_ddim_s30_trailing_cfg7.5/f231.png
+f232,"a tray of food on a wooden table with bread, carrots, sauce, nuts and a muffin",42,ddim,30,trailing,7.5,16.99,,outputs/sd21_ddim_s30_trailing_cfg7.5/f232.png
+f233,a white sink a towel and some brown cabinets,42,ddim,30,trailing,7.5,17.068,,outputs/sd21_ddim_s30_trailing_cfg7.5/f233.png
+f234,"two friends are sitting on the couch, enjoying a game played on the wii",42,ddim,30,trailing,7.5,16.935,,outputs/sd21_ddim_s30_trailing_cfg7.5/f234.png
+f235,an open market has a large table of bananas,42,ddim,30,trailing,7.5,16.965,,outputs/sd21_ddim_s30_trailing_cfg7.5/f235.png
+f236,the white laptop is turned off but left open,42,ddim,30,trailing,7.5,16.944,,outputs/sd21_ddim_s30_trailing_cfg7.5/f236.png
+f237,a man preparing food in a restaurant kitchen,42,ddim,30,trailing,7.5,16.93,,outputs/sd21_ddim_s30_trailing_cfg7.5/f237.png
+f238,the sheep with most of it's wool shaved off stands near the herd,42,ddim,30,trailing,7.5,16.958,,outputs/sd21_ddim_s30_trailing_cfg7.5/f238.png
+f239,the young man is holding a plate of food,42,ddim,30,trailing,7.5,16.922,,outputs/sd21_ddim_s30_trailing_cfg7.5/f239.png
+f240,the man is standing on a bed playing guitar,42,ddim,30,trailing,7.5,17.062,,outputs/sd21_ddim_s30_trailing_cfg7.5/f240.png
+f241,a man holding a cheeseburger made out of donuts,42,ddim,30,trailing,7.5,16.979,,outputs/sd21_ddim_s30_trailing_cfg7.5/f241.png
+f242,a baby sitting in a chair getting a haircut,42,ddim,30,trailing,7.5,16.978,,outputs/sd21_ddim_s30_trailing_cfg7.5/f242.png
+f243,a dog sitting near a door with a bottle next to it,42,ddim,30,trailing,7.5,16.978,,outputs/sd21_ddim_s30_trailing_cfg7.5/f243.png
+f244,a cat laying on a pillow on a couch,42,ddim,30,trailing,7.5,16.984,,outputs/sd21_ddim_s30_trailing_cfg7.5/f244.png
+f245,a business on the corner of a big busy city street,42,ddim,30,trailing,7.5,16.947,,outputs/sd21_ddim_s30_trailing_cfg7.5/f245.png
+f246,a baseball player taking a swing at a ball,42,ddim,30,trailing,7.5,16.934,,outputs/sd21_ddim_s30_trailing_cfg7.5/f246.png
+f247,skate boarder crashed into the trees jumping over a fence,42,ddim,30,trailing,7.5,17.065,,outputs/sd21_ddim_s30_trailing_cfg7.5/f247.png
+f248,a boy swinging a baseball bat on a field near others,42,ddim,30,trailing,7.5,17.019,,outputs/sd21_ddim_s30_trailing_cfg7.5/f248.png
+f249,a pan of stir fried vegetables being cooked,42,ddim,30,trailing,7.5,16.962,,outputs/sd21_ddim_s30_trailing_cfg7.5/f249.png
+f250,a large tall building with a clock on the top,42,ddim,30,trailing,7.5,16.95,,outputs/sd21_ddim_s30_trailing_cfg7.5/f250.png
+f251,a woman smiling with glasses on standing in the snow with two poles,42,ddim,30,trailing,7.5,17.08,,outputs/sd21_ddim_s30_trailing_cfg7.5/f251.png
+f252,four bowls of different eatables are kept on the slab,42,ddim,30,trailing,7.5,17.059,,outputs/sd21_ddim_s30_trailing_cfg7.5/f252.png
+f253,a cat sits on a computer desk next to a keyboard,42,ddim,30,trailing,7.5,16.994,,outputs/sd21_ddim_s30_trailing_cfg7.5/f253.png
+f254,traditional american comfort food arranged on a plate,42,ddim,30,trailing,7.5,17.003,,outputs/sd21_ddim_s30_trailing_cfg7.5/f254.png
+f255,a open laptop with a mouse beside it,42,ddim,30,trailing,7.5,17.026,,outputs/sd21_ddim_s30_trailing_cfg7.5/f255.png
+f256,an open box of doughnuts on a table,42,ddim,30,trailing,7.5,17.048,,outputs/sd21_ddim_s30_trailing_cfg7.5/f256.png
+f257,people browse the shops while walking on a busy street,42,ddim,30,trailing,7.5,17.002,,outputs/sd21_ddim_s30_trailing_cfg7.5/f257.png
+f258,a teddy bear and a stuffed fish set next to each other,42,ddim,30,trailing,7.5,17.033,,outputs/sd21_ddim_s30_trailing_cfg7.5/f258.png
+f259,a girl brushing her teeth holding up her other hand trying to shield from the camera,42,ddim,30,trailing,7.5,16.852,,outputs/sd21_ddim_s30_trailing_cfg7.5/f259.png
+f260,a young zebra grooms its self in the sun,42,ddim,30,trailing,7.5,16.861,,outputs/sd21_ddim_s30_trailing_cfg7.5/f260.png
+f261,a man holding a tennis racquet on a tennis court,42,ddim,30,trailing,7.5,17.041,,outputs/sd21_ddim_s30_trailing_cfg7.5/f261.png
+f262,the two people stand next to each other playing the video game,42,ddim,30,trailing,7.5,17.011,,outputs/sd21_ddim_s30_trailing_cfg7.5/f262.png
+f263,a living room with a wooden floor filled with furniture,42,ddim,30,trailing,7.5,16.914,,outputs/sd21_ddim_s30_trailing_cfg7.5/f263.png
+f264,a cat curled up in a white bathroom sink,42,ddim,30,trailing,7.5,16.879,,outputs/sd21_ddim_s30_trailing_cfg7.5/f264.png
+f265,there are fried doughnuts in a pan to buy,42,ddim,30,trailing,7.5,16.89,,outputs/sd21_ddim_s30_trailing_cfg7.5/f265.png
+f266,tennis player getting ready to back hand the ball over the net,42,ddim,30,trailing,7.5,16.955,,outputs/sd21_ddim_s30_trailing_cfg7.5/f266.png
+f267,a person on skis skiing down a mountain,42,ddim,30,trailing,7.5,17.01,,outputs/sd21_ddim_s30_trailing_cfg7.5/f267.png
+f268,a person is eating food at the table,42,ddim,30,trailing,7.5,17.029,,outputs/sd21_ddim_s30_trailing_cfg7.5/f268.png
+f269,a man taking a photo with his right hand and eating food with his left hand,42,ddim,30,trailing,7.5,17.023,,outputs/sd21_ddim_s30_trailing_cfg7.5/f269.png
+f270,a stop sign sittin on a pole that is somewhat broken,42,ddim,30,trailing,7.5,16.933,,outputs/sd21_ddim_s30_trailing_cfg7.5/f270.png
+f271,sheep running through town all together in a crowd,42,ddim,30,trailing,7.5,16.843,,outputs/sd21_ddim_s30_trailing_cfg7.5/f271.png
+f272,a giraffe looking and walking around a field,42,ddim,30,trailing,7.5,16.811,,outputs/sd21_ddim_s30_trailing_cfg7.5/f272.png
+f273,a sandwich and some grapes are sitting on top of a tablecloth,42,ddim,30,trailing,7.5,16.85,,outputs/sd21_ddim_s30_trailing_cfg7.5/f273.png
+f274,a pizza with sausage tomato green peppers and cheese,42,ddim,30,trailing,7.5,16.782,,outputs/sd21_ddim_s30_trailing_cfg7.5/f274.png
+f275,two computers on a large wooden computer desk,42,ddim,30,trailing,7.5,16.832,,outputs/sd21_ddim_s30_trailing_cfg7.5/f275.png
+f276,a man poses with a picture of a bear and a car,42,ddim,30,trailing,7.5,17.0,,outputs/sd21_ddim_s30_trailing_cfg7.5/f276.png
+f277,a picture of a t.v. showing court room proceedings,42,ddim,30,trailing,7.5,16.901,,outputs/sd21_ddim_s30_trailing_cfg7.5/f277.png
+f278,a person walking by stop sign at street intersection,42,ddim,30,trailing,7.5,16.937,,outputs/sd21_ddim_s30_trailing_cfg7.5/f278.png
+f279,a scooter and tiny truck at a beach dry dock,42,ddim,30,trailing,7.5,16.959,,outputs/sd21_ddim_s30_trailing_cfg7.5/f279.png
+f280,children at a birthday party sitting at a picnic table,42,ddim,30,trailing,7.5,16.89,,outputs/sd21_ddim_s30_trailing_cfg7.5/f280.png
+f281,a baseball player throws a pitch while others watch from the dugout,42,ddim,30,trailing,7.5,16.886,,outputs/sd21_ddim_s30_trailing_cfg7.5/f281.png
+f282,a smiling woman in uniform on a cell phone,42,ddim,30,trailing,7.5,16.773,,outputs/sd21_ddim_s30_trailing_cfg7.5/f282.png
+f283,a person in the snow on some skis,42,ddim,30,trailing,7.5,17.04,,outputs/sd21_ddim_s30_trailing_cfg7.5/f283.png
+f284,a white plate topped with three different types of foods,42,ddim,30,trailing,7.5,16.971,,outputs/sd21_ddim_s30_trailing_cfg7.5/f284.png
+f285,three urinals each have small signs posted above them,42,ddim,30,trailing,7.5,16.793,,outputs/sd21_ddim_s30_trailing_cfg7.5/f285.png
+f286,four black horses being driven across the sky on this ancient vase,42,ddim,30,trailing,7.5,16.812,,outputs/sd21_ddim_s30_trailing_cfg7.5/f286.png
+f287,a model in a blue and white dress sits for a photo,42,ddim,30,trailing,7.5,16.81,,outputs/sd21_ddim_s30_trailing_cfg7.5/f287.png
+f288,a fire engine has red and yellow checkers,42,ddim,30,trailing,7.5,16.789,,outputs/sd21_ddim_s30_trailing_cfg7.5/f288.png
+f289,there is a cat that is sitting in front of a tv,42,ddim,30,trailing,7.5,16.78,,outputs/sd21_ddim_s30_trailing_cfg7.5/f289.png
+f290,a pizza has been topped with ham near a large glass of wine,42,ddim,30,trailing,7.5,16.959,,outputs/sd21_ddim_s30_trailing_cfg7.5/f290.png
+f291,a man prepares to swing his bat while another man looks at him on the baseball field,42,ddim,30,trailing,7.5,16.84,,outputs/sd21_ddim_s30_trailing_cfg7.5/f291.png
+f292,a pair of gold scissors laying on a bag of decorations,42,ddim,30,trailing,7.5,16.894,,outputs/sd21_ddim_s30_trailing_cfg7.5/f292.png
+f293,boy swinging a bat and about to hit a pitched ball,42,ddim,30,trailing,7.5,16.823,,outputs/sd21_ddim_s30_trailing_cfg7.5/f293.png
+f294,a man holding a yellow kite while standing in a room,42,ddim,30,trailing,7.5,16.97,,outputs/sd21_ddim_s30_trailing_cfg7.5/f294.png
+f295,a young girl in tennis shoes riding a skateboard,42,ddim,30,trailing,7.5,16.81,,outputs/sd21_ddim_s30_trailing_cfg7.5/f295.png
+f296,furry goats and other animals in a crowded pen,42,ddim,30,trailing,7.5,16.785,,outputs/sd21_ddim_s30_trailing_cfg7.5/f296.png
+f297,a few people are getting of a plane,42,ddim,30,trailing,7.5,16.988,,outputs/sd21_ddim_s30_trailing_cfg7.5/f297.png
+f298,a large group of people flying kites beside a body of water,42,ddim,30,trailing,7.5,16.936,,outputs/sd21_ddim_s30_trailing_cfg7.5/f298.png
+f299,"the bride and groom stand behind a square, multi-layer wedding cake",42,ddim,30,trailing,7.5,16.856,,outputs/sd21_ddim_s30_trailing_cfg7.5/f299.png
+f300,a bathtub is filled with junk in a dirty bathroom,42,ddim,30,trailing,7.5,16.861,,outputs/sd21_ddim_s30_trailing_cfg7.5/f300.png
+f301,soigo'd is soccer player number 8 preparing to kick a soccer ball,42,ddim,30,trailing,7.5,16.812,,outputs/sd21_ddim_s30_trailing_cfg7.5/f301.png
+f302,a person using a photo filter holding a samsung cell phone,42,ddim,30,trailing,7.5,17.014,,outputs/sd21_ddim_s30_trailing_cfg7.5/f302.png
+f303,a young boy sitting in front of a plate of food,42,ddim,30,trailing,7.5,17.332,,outputs/sd21_ddim_s30_trailing_cfg7.5/f303.png
+f304,a pair of scissor that is laying on a wooden table,42,ddim,30,trailing,7.5,17.191,,outputs/sd21_ddim_s30_trailing_cfg7.5/f304.png
+f305,a passenger train is sitting at a station,42,ddim,30,trailing,7.5,16.851,,outputs/sd21_ddim_s30_trailing_cfg7.5/f305.png
+f306,arrows show what to do with the bowls of food,42,ddim,30,trailing,7.5,16.909,,outputs/sd21_ddim_s30_trailing_cfg7.5/f306.png
+f307,a few tennis players play on an outdoor court,42,ddim,30,trailing,7.5,16.874,,outputs/sd21_ddim_s30_trailing_cfg7.5/f307.png
+f308,there are two women holding objects in their hands,42,ddim,30,trailing,7.5,16.745,,outputs/sd21_ddim_s30_trailing_cfg7.5/f308.png
+f309,some flowers in a clear vase filled with water,42,ddim,30,trailing,7.5,16.725,,outputs/sd21_ddim_s30_trailing_cfg7.5/f309.png
+f310,a desk topped with snacks and electronics with office supplies,42,ddim,30,trailing,7.5,16.725,,outputs/sd21_ddim_s30_trailing_cfg7.5/f310.png
+f311,there are two people that are standing in a farmers market,42,ddim,30,trailing,7.5,16.892,,outputs/sd21_ddim_s30_trailing_cfg7.5/f311.png
+f312,a large orbital vase sits next to a candle on a table,42,ddim,30,trailing,7.5,16.88,,outputs/sd21_ddim_s30_trailing_cfg7.5/f312.png
+f313,a large flower in a vase is sitting on some wood,42,ddim,30,trailing,7.5,16.817,,outputs/sd21_ddim_s30_trailing_cfg7.5/f313.png
+f314,a bear shaped birthday cake with candles on a table,42,ddim,30,trailing,7.5,16.826,,outputs/sd21_ddim_s30_trailing_cfg7.5/f314.png
+f315,a baseball game as seen through the safety netting behind the batter,42,ddim,30,trailing,7.5,16.771,,outputs/sd21_ddim_s30_trailing_cfg7.5/f315.png
+f316,a person in a ski suit skiing down a slope,42,ddim,30,trailing,7.5,16.727,,outputs/sd21_ddim_s30_trailing_cfg7.5/f316.png
+f317,a man leaning back with a tennis racquet in his hand,42,ddim,30,trailing,7.5,16.729,,outputs/sd21_ddim_s30_trailing_cfg7.5/f317.png
+f318,"a cluttered collection of various items including a wig, shoes, umbrella and a photo",42,ddim,30,trailing,7.5,16.933,,outputs/sd21_ddim_s30_trailing_cfg7.5/f318.png
+f319,woman playing nintendo wii in font of business people in office,42,ddim,30,trailing,7.5,16.862,,outputs/sd21_ddim_s30_trailing_cfg7.5/f319.png
+f320,a desktop setup with a laptop and two monitors,42,ddim,30,trailing,7.5,16.806,,outputs/sd21_ddim_s30_trailing_cfg7.5/f320.png
+f321,a dog quietly sleeping in his bed enjoying the sun,42,ddim,30,trailing,7.5,16.778,,outputs/sd21_ddim_s30_trailing_cfg7.5/f321.png
+f322,the fruits are all in a container in the window,42,ddim,30,trailing,7.5,16.795,,outputs/sd21_ddim_s30_trailing_cfg7.5/f322.png
+f323,a closeup of an orange still on the tree,42,ddim,30,trailing,7.5,16.725,,outputs/sd21_ddim_s30_trailing_cfg7.5/f323.png
+f324,a bed and comforter with three different cats sitting and laying down on the bed,42,ddim,30,trailing,7.5,16.728,,outputs/sd21_ddim_s30_trailing_cfg7.5/f324.png
+f325,several male baseball players playing a game while fans watch,42,ddim,30,trailing,7.5,16.843,,outputs/sd21_ddim_s30_trailing_cfg7.5/f325.png
+f326,the personal sized pizza is on a table in the restaurant full of people,42,ddim,30,trailing,7.5,16.921,,outputs/sd21_ddim_s30_trailing_cfg7.5/f326.png
+f327,a sandwich display and a sign at an eatery,42,ddim,30,trailing,7.5,16.888,,outputs/sd21_ddim_s30_trailing_cfg7.5/f327.png
+f328,a bunch of vegetables cooking in a pot,42,ddim,30,trailing,7.5,16.843,,outputs/sd21_ddim_s30_trailing_cfg7.5/f328.png
+f329,the child poses with a fork on his dessert plate,42,ddim,30,trailing,7.5,16.77,,outputs/sd21_ddim_s30_trailing_cfg7.5/f329.png
+f330,"a person holding a stick, pushing a boat near a bunch of bamboo reeds",42,ddim,30,trailing,7.5,16.767,,outputs/sd21_ddim_s30_trailing_cfg7.5/f330.png
+f331,three females impatiently waiting. two of them are on their cell phones,42,ddim,30,trailing,7.5,16.779,,outputs/sd21_ddim_s30_trailing_cfg7.5/f331.png
+f332,someone who is on a snowboard midair doing a trick,42,ddim,30,trailing,7.5,16.954,,outputs/sd21_ddim_s30_trailing_cfg7.5/f332.png
+f333,a bunch of remotes that are in cloth holders,42,ddim,30,trailing,7.5,16.933,,outputs/sd21_ddim_s30_trailing_cfg7.5/f333.png
+f334,a very large orange boat floating in a lake,42,ddim,30,trailing,7.5,16.864,,outputs/sd21_ddim_s30_trailing_cfg7.5/f334.png
+f335,the older man is sitting in the bed of a truck,42,ddim,30,trailing,7.5,16.83,,outputs/sd21_ddim_s30_trailing_cfg7.5/f335.png
+f336,a display of a variety of donuts at a store,42,ddim,30,trailing,7.5,16.794,,outputs/sd21_ddim_s30_trailing_cfg7.5/f336.png
+f337,a cat lays down on a bed,42,ddim,30,trailing,7.5,16.853,,outputs/sd21_ddim_s30_trailing_cfg7.5/f337.png
+f338,a large living room with a wall painted green,42,ddim,30,trailing,7.5,16.825,,outputs/sd21_ddim_s30_trailing_cfg7.5/f338.png
+f339,an adult giraffe standing next to a small elephant,42,ddim,30,trailing,7.5,16.753,,outputs/sd21_ddim_s30_trailing_cfg7.5/f339.png
+f340,some apples oranges and another yellow and green fruit,42,ddim,30,trailing,7.5,17.029,,outputs/sd21_ddim_s30_trailing_cfg7.5/f340.png
+f341,a bunch of people are standing in the snow,42,ddim,30,trailing,7.5,16.785,,outputs/sd21_ddim_s30_trailing_cfg7.5/f341.png
+f342,an orange kitchen with a white refrigerator stove oven and dishwasher,42,ddim,30,trailing,7.5,16.829,,outputs/sd21_ddim_s30_trailing_cfg7.5/f342.png
+f343,a player running the bases of a base ball game while an opposing player goes for the ball,42,ddim,30,trailing,7.5,16.823,,outputs/sd21_ddim_s30_trailing_cfg7.5/f343.png
+f344,a computer keyboard sitting next to a mouse,42,ddim,30,trailing,7.5,16.778,,outputs/sd21_ddim_s30_trailing_cfg7.5/f344.png
+f345,a herd of sheep are grazing in a green field,42,ddim,30,trailing,7.5,16.727,,outputs/sd21_ddim_s30_trailing_cfg7.5/f345.png
+f346,various different pictures of food in a bowl,42,ddim,30,trailing,7.5,16.973,,outputs/sd21_ddim_s30_trailing_cfg7.5/f346.png
+f347,a lot of people are skiing on the mountain,42,ddim,30,trailing,7.5,17.338,,outputs/sd21_ddim_s30_trailing_cfg7.5/f347.png
+f348,a middle aged man is looking at his phone,42,ddim,30,trailing,7.5,17.478,,outputs/sd21_ddim_s30_trailing_cfg7.5/f348.png
+f349,a group of three people standing next to each other in front of a doorway,42,ddim,30,trailing,7.5,17.412,,outputs/sd21_ddim_s30_trailing_cfg7.5/f349.png
+f350,a desk with a laptop a mouse and a bottle of water,42,ddim,30,trailing,7.5,17.305,,outputs/sd21_ddim_s30_trailing_cfg7.5/f350.png
+f351,two women under sun umbrellas wait to across an urban street,42,ddim,30,trailing,7.5,16.999,,outputs/sd21_ddim_s30_trailing_cfg7.5/f351.png
+f352,a little boy swinging a bat while adults watch,42,ddim,30,trailing,7.5,17.052,,outputs/sd21_ddim_s30_trailing_cfg7.5/f352.png
+f353,"a beige living room with a cabinet,flowers, lamp and armchair",42,ddim,30,trailing,7.5,16.678,,outputs/sd21_ddim_s30_trailing_cfg7.5/f353.png
+f354,covered seating in front of a restaurant by a lake,42,ddim,30,trailing,7.5,16.867,,outputs/sd21_ddim_s30_trailing_cfg7.5/f354.png
+f355,a sandwich is cut sitting on a plate,42,ddim,30,trailing,7.5,16.768,,outputs/sd21_ddim_s30_trailing_cfg7.5/f355.png
+f356,a man pours a drink of wine for two companions,42,ddim,30,trailing,7.5,16.807,,outputs/sd21_ddim_s30_trailing_cfg7.5/f356.png
+f357,a red and grey fire hydrant on a street corner,42,ddim,30,trailing,7.5,16.847,,outputs/sd21_ddim_s30_trailing_cfg7.5/f357.png
+f358,a store covered in graffiti on a street corner,42,ddim,30,trailing,7.5,16.78,,outputs/sd21_ddim_s30_trailing_cfg7.5/f358.png
+f359,many electronic devises and a tangle of wires are on and around the desk,42,ddim,30,trailing,7.5,16.867,,outputs/sd21_ddim_s30_trailing_cfg7.5/f359.png
+f360,"green, yellow, and pink teddy bears sitting on top of a table on display",42,ddim,30,trailing,7.5,16.843,,outputs/sd21_ddim_s30_trailing_cfg7.5/f360.png
+f361,trains and buses in a town with a large mountain behind it,42,ddim,30,trailing,7.5,17.131,,outputs/sd21_ddim_s30_trailing_cfg7.5/f361.png
+f362,the pizza is being served with a cold soda,42,ddim,30,trailing,7.5,16.838,,outputs/sd21_ddim_s30_trailing_cfg7.5/f362.png
+f363,two bears are perched on trees out in the fog,42,ddim,30,trailing,7.5,16.912,,outputs/sd21_ddim_s30_trailing_cfg7.5/f363.png
+f364,a group of people on some horses that are standing on a road,42,ddim,30,trailing,7.5,16.879,,outputs/sd21_ddim_s30_trailing_cfg7.5/f364.png
+f365,a video screen with faces of a couple of guys on it,42,ddim,30,trailing,7.5,16.86,,outputs/sd21_ddim_s30_trailing_cfg7.5/f365.png
+f366,children are playing near a beach at sunset,42,ddim,30,trailing,7.5,16.865,,outputs/sd21_ddim_s30_trailing_cfg7.5/f366.png
+f367,a blue suitcase sits on the floor in front of 2 pair of shoes,42,ddim,30,trailing,7.5,16.793,,outputs/sd21_ddim_s30_trailing_cfg7.5/f367.png
+f368,an image of a bus that is going down the tracks,42,ddim,30,trailing,7.5,17.068,,outputs/sd21_ddim_s30_trailing_cfg7.5/f368.png
+f369,three beautiful young ladies eating one slice of pizza,42,ddim,30,trailing,7.5,16.995,,outputs/sd21_ddim_s30_trailing_cfg7.5/f369.png
+f370,"man on a contraption, surrounded by a bicycle and another person",42,ddim,30,trailing,7.5,16.945,,outputs/sd21_ddim_s30_trailing_cfg7.5/f370.png
+f371,a twin propeller plane sits parked on a run way,42,ddim,30,trailing,7.5,16.861,,outputs/sd21_ddim_s30_trailing_cfg7.5/f371.png
+f372,a woman standing on a lush green park holding a green frisbee,42,ddim,30,trailing,7.5,16.893,,outputs/sd21_ddim_s30_trailing_cfg7.5/f372.png
+f373,a microwave that is sitting outside in the street,42,ddim,30,trailing,7.5,17.215,,outputs/sd21_ddim_s30_trailing_cfg7.5/f373.png
+f374,the two giraffes are standing in a pasture,42,ddim,30,trailing,7.5,17.302,,outputs/sd21_ddim_s30_trailing_cfg7.5/f374.png
+f375,the skier is at the bottom of the mountain in the snow,42,ddim,30,trailing,7.5,17.088,,outputs/sd21_ddim_s30_trailing_cfg7.5/f375.png
+f376,a kitchen area features a white refrigerator a stove and other appliances and brown cabinets,42,ddim,30,trailing,7.5,17.12,,outputs/sd21_ddim_s30_trailing_cfg7.5/f376.png
+f377,a kitchen with dark wood cabinets and black appliances,42,ddim,30,trailing,7.5,17.687,,outputs/sd21_ddim_s30_trailing_cfg7.5/f377.png
+f378,a person on skis with ski poles standing at the top of a hill,42,ddim,30,trailing,7.5,16.643,,outputs/sd21_ddim_s30_trailing_cfg7.5/f378.png
+f379,a group of people wait in a red reception area,42,ddim,30,trailing,7.5,16.577,,outputs/sd21_ddim_s30_trailing_cfg7.5/f379.png
+f380,a wrap served with a container of bacon and another container of vegetables,42,ddim,30,trailing,7.5,16.333,,outputs/sd21_ddim_s30_trailing_cfg7.5/f380.png
+f381,meal with corn on the cob placed on a plate,42,ddim,30,trailing,7.5,16.293,,outputs/sd21_ddim_s30_trailing_cfg7.5/f381.png
+f382,two baby animals are play fighting with eat other,42,ddim,30,trailing,7.5,16.272,,outputs/sd21_ddim_s30_trailing_cfg7.5/f382.png
+f383,a baby looking at a picture book while mother looks on,42,ddim,30,trailing,7.5,16.815,,outputs/sd21_ddim_s30_trailing_cfg7.5/f383.png
+f384,a man is on the motor bike with a helemt,42,ddim,30,trailing,7.5,16.519,,outputs/sd21_ddim_s30_trailing_cfg7.5/f384.png
+f385,a white toilet bowl with the lid up and seat down,42,ddim,30,trailing,7.5,16.753,,outputs/sd21_ddim_s30_trailing_cfg7.5/f385.png
+f386,a person petting the head of a cute fluffy sheep,42,ddim,30,trailing,7.5,16.568,,outputs/sd21_ddim_s30_trailing_cfg7.5/f386.png
+f387,a city street filled with lots of traffic and lined with buildings,42,ddim,30,trailing,7.5,16.572,,outputs/sd21_ddim_s30_trailing_cfg7.5/f387.png
+f388,a group of skiers going downhill together,42,ddim,30,trailing,7.5,16.591,,outputs/sd21_ddim_s30_trailing_cfg7.5/f388.png
+f389,a woman holds a baby while sitting next to a cage with a bird in it,42,ddim,30,trailing,7.5,16.112,,outputs/sd21_ddim_s30_trailing_cfg7.5/f389.png
+f390,a bunch of bottle sitting under a little bed,42,ddim,30,trailing,7.5,16.314,,outputs/sd21_ddim_s30_trailing_cfg7.5/f390.png
+f391,a bed with stacked pillows is in a bedroom with a chair,42,ddim,30,trailing,7.5,16.331,,outputs/sd21_ddim_s30_trailing_cfg7.5/f391.png
+f392,a person standing next to a metal pot holder in a kitchen,42,ddim,30,trailing,7.5,16.131,,outputs/sd21_ddim_s30_trailing_cfg7.5/f392.png
+f393,a pair of smiling young people play a wii game,42,ddim,30,trailing,7.5,16.423,,outputs/sd21_ddim_s30_trailing_cfg7.5/f393.png
+f394,a woman in white mans the camera that is recording the meeting,42,ddim,30,trailing,7.5,16.359,,outputs/sd21_ddim_s30_trailing_cfg7.5/f394.png
+f395,various foods are sitting on the plate with a fork,42,ddim,30,trailing,7.5,16.378,,outputs/sd21_ddim_s30_trailing_cfg7.5/f395.png
+f396,a plastic tree with a doughnut hanging by a strip of red ribbon,42,ddim,30,trailing,7.5,16.404,,outputs/sd21_ddim_s30_trailing_cfg7.5/f396.png
+f397,the unmade bed has three pillows on it,42,ddim,30,trailing,7.5,16.346,,outputs/sd21_ddim_s30_trailing_cfg7.5/f397.png
+f398,a few people flying homemade kites in the center of some buildings,42,ddim,30,trailing,7.5,16.182,,outputs/sd21_ddim_s30_trailing_cfg7.5/f398.png
+f399,a close up of a giraffes head with a wooden wall in the background,42,ddim,30,trailing,7.5,16.174,,outputs/sd21_ddim_s30_trailing_cfg7.5/f399.png
+f400,a chef's display of ingredients and pastry creations,42,ddim,30,trailing,7.5,16.172,,outputs/sd21_ddim_s30_trailing_cfg7.5/f400.png
+f401,"there are is a picture of a couple, a beany baby bear, and pot of grass on a mantle",42,ddim,30,trailing,7.5,16.264,,outputs/sd21_ddim_s30_trailing_cfg7.5/f401.png
+f402,a swan in the water near a boat tied to a dock,42,ddim,30,trailing,7.5,15.886,,outputs/sd21_ddim_s30_trailing_cfg7.5/f402.png
+f403,a skateboarder demonstrates on his skateboard that has a large wheel in the back,42,ddim,30,trailing,7.5,16.002,,outputs/sd21_ddim_s30_trailing_cfg7.5/f403.png
+f404,an airplane pulled up to a gate on the tarmac,42,ddim,30,trailing,7.5,16.02,,outputs/sd21_ddim_s30_trailing_cfg7.5/f404.png
+f405,a soccer playing getting ready to kick a ball during a game,42,ddim,30,trailing,7.5,15.953,,outputs/sd21_ddim_s30_trailing_cfg7.5/f405.png
+f406,a glass bowl filled with prunes and bananas,42,ddim,30,trailing,7.5,15.844,,outputs/sd21_ddim_s30_trailing_cfg7.5/f406.png
+f407,several sheep are in a pen as some kids stand next to it while one boy has his hand on one of the sheep's head,42,ddim,30,trailing,7.5,15.949,,outputs/sd21_ddim_s30_trailing_cfg7.5/f407.png
+f408,an office with a couple of computers on a desk and a work ligt,42,ddim,30,trailing,7.5,16.096,,outputs/sd21_ddim_s30_trailing_cfg7.5/f408.png
+f409,a elephant standing next to an enclosure getting washed,42,ddim,30,trailing,7.5,16.11,,outputs/sd21_ddim_s30_trailing_cfg7.5/f409.png
+f410,the motorcycles are parked on the side of the building,42,ddim,30,trailing,7.5,16.306,,outputs/sd21_ddim_s30_trailing_cfg7.5/f410.png
+f411,a building with a large clock on the outside,42,ddim,30,trailing,7.5,16.314,,outputs/sd21_ddim_s30_trailing_cfg7.5/f411.png
+f412,a group of birds in a bunch of puddles,42,ddim,30,trailing,7.5,16.623,,outputs/sd21_ddim_s30_trailing_cfg7.5/f412.png
+f413,a sleek modern bathroom design with square sinks,42,ddim,30,trailing,7.5,16.297,,outputs/sd21_ddim_s30_trailing_cfg7.5/f413.png
+f414,a grassy field with a solitary horse in the distance,42,ddim,30,trailing,7.5,17.561,,outputs/sd21_ddim_s30_trailing_cfg7.5/f414.png
+f415,there is a bird standing on the back of the cow,42,ddim,30,trailing,7.5,17.881,,outputs/sd21_ddim_s30_trailing_cfg7.5/f415.png
+f416,a man in a wetsuit carries a surfboard on the beach,42,ddim,30,trailing,7.5,17.305,,outputs/sd21_ddim_s30_trailing_cfg7.5/f416.png
+f417,a train crosses as a bunch of gathered vehicles watch,42,ddim,30,trailing,7.5,17.064,,outputs/sd21_ddim_s30_trailing_cfg7.5/f417.png
+f418,a black building that says first avenue and 7th street entry,42,ddim,30,trailing,7.5,16.846,,outputs/sd21_ddim_s30_trailing_cfg7.5/f418.png
+f419,a herd of cattle grazing on a lush green field,42,ddim,30,trailing,7.5,16.494,,outputs/sd21_ddim_s30_trailing_cfg7.5/f419.png
+f420,a man is wearing surgical type scissors as bifocal glasses,42,ddim,30,trailing,7.5,16.526,,outputs/sd21_ddim_s30_trailing_cfg7.5/f420.png
+f421,a person wearing a towel is drying their hair with a hair dryer,42,ddim,30,trailing,7.5,16.425,,outputs/sd21_ddim_s30_trailing_cfg7.5/f421.png
+f422,an airplane is vintage and is on display,42,ddim,30,trailing,7.5,16.637,,outputs/sd21_ddim_s30_trailing_cfg7.5/f422.png
+f423,"a bowl sitting on a plate with cucmbers, lettuce and meat in it",42,ddim,30,trailing,7.5,16.553,,outputs/sd21_ddim_s30_trailing_cfg7.5/f423.png
+f424,two men standing next to a bike parked on a street corner,42,ddim,30,trailing,7.5,16.599,,outputs/sd21_ddim_s30_trailing_cfg7.5/f424.png
+f425,some adults and a child are in a photograph,42,ddim,30,trailing,7.5,16.311,,outputs/sd21_ddim_s30_trailing_cfg7.5/f425.png
+f426,a person is stiing on a couch watching tv,42,ddim,30,trailing,7.5,16.329,,outputs/sd21_ddim_s30_trailing_cfg7.5/f426.png
+f427,a man and woman that are standing next to rocks,42,ddim,30,trailing,7.5,16.351,,outputs/sd21_ddim_s30_trailing_cfg7.5/f427.png
+f428,there is a man sitting around many birds,42,ddim,30,trailing,7.5,16.32,,outputs/sd21_ddim_s30_trailing_cfg7.5/f428.png
+f429,two men in orange vests are next to a train,42,ddim,30,trailing,7.5,16.417,,outputs/sd21_ddim_s30_trailing_cfg7.5/f429.png
+f430,a double sink with a bowl of food on the sink counter top,42,ddim,30,trailing,7.5,16.633,,outputs/sd21_ddim_s30_trailing_cfg7.5/f430.png
+f431,a cow in a field standing in the shade of a tree,42,ddim,30,trailing,7.5,16.421,,outputs/sd21_ddim_s30_trailing_cfg7.5/f431.png
+f432,two cell phones of differing quality are set side by side on a table,42,ddim,30,trailing,7.5,16.418,,outputs/sd21_ddim_s30_trailing_cfg7.5/f432.png
+f433,a pizza on a plate on a table with wine,42,ddim,30,trailing,7.5,16.398,,outputs/sd21_ddim_s30_trailing_cfg7.5/f433.png
+f434,"a black woman wearing white attire and shoes running on a tennis court,",42,ddim,30,trailing,7.5,16.42,,outputs/sd21_ddim_s30_trailing_cfg7.5/f434.png
+f435,a big bowl with some food inside of it,42,ddim,30,trailing,7.5,16.384,,outputs/sd21_ddim_s30_trailing_cfg7.5/f435.png
+f436,there is a fire hydrant next to a red sign,42,ddim,30,trailing,7.5,16.513,,outputs/sd21_ddim_s30_trailing_cfg7.5/f436.png
+f437,a orange cat with green eyes and long whiskers,42,ddim,30,trailing,7.5,16.635,,outputs/sd21_ddim_s30_trailing_cfg7.5/f437.png
+f438,a female is talking on the phone and a laptop on a table,42,ddim,30,trailing,7.5,16.947,,outputs/sd21_ddim_s30_trailing_cfg7.5/f438.png
+f439,the broccoli platter in the dish is mostly eaten up,42,ddim,30,trailing,7.5,16.613,,outputs/sd21_ddim_s30_trailing_cfg7.5/f439.png
+f440,a stuffed animal with a smaller one on its back,42,ddim,30,trailing,7.5,16.48,,outputs/sd21_ddim_s30_trailing_cfg7.5/f440.png
+f441,a person sitting on desk operating a laptop next to two other,42,ddim,30,trailing,7.5,16.448,,outputs/sd21_ddim_s30_trailing_cfg7.5/f441.png
+f442,a child eats food from a bowl at a table,42,ddim,30,trailing,7.5,16.186,,outputs/sd21_ddim_s30_trailing_cfg7.5/f442.png
+f443,a smothered beef sandwich is sided with pickles and slaw,42,ddim,30,trailing,7.5,16.07,,outputs/sd21_ddim_s30_trailing_cfg7.5/f443.png
+f444,a round outdoor courtyard table with a hotdog and a bag of chips on it,42,ddim,30,trailing,7.5,16.191,,outputs/sd21_ddim_s30_trailing_cfg7.5/f444.png
+f445,a small child laying on a bed drinking from a bottle,42,ddim,30,trailing,7.5,16.3,,outputs/sd21_ddim_s30_trailing_cfg7.5/f445.png
+f446,a dog with its face resting on the side of a boat,42,ddim,30,trailing,7.5,16.471,,outputs/sd21_ddim_s30_trailing_cfg7.5/f446.png
+f447,a woman feeds a toddler a hot dog while he holds a purple bottle,42,ddim,30,trailing,7.5,16.616,,outputs/sd21_ddim_s30_trailing_cfg7.5/f447.png
+f448,a couple equipped with umbrella hats taking a break from walking their dog on a bridge on a rainy day,42,ddim,30,trailing,7.5,16.394,,outputs/sd21_ddim_s30_trailing_cfg7.5/f448.png
+f449,a large elephant rests on a black pole,42,ddim,30,trailing,7.5,16.185,,outputs/sd21_ddim_s30_trailing_cfg7.5/f449.png
+f450,some people sitting and standing on the beach,42,ddim,30,trailing,7.5,16.165,,outputs/sd21_ddim_s30_trailing_cfg7.5/f450.png
+f451,a woman in a blue top with headphones and two cellphones,42,ddim,30,trailing,7.5,16.279,,outputs/sd21_ddim_s30_trailing_cfg7.5/f451.png
+f452,there are two people in the middle of the pool,42,ddim,30,trailing,7.5,16.702,,outputs/sd21_ddim_s30_trailing_cfg7.5/f452.png
+f453,it is a lighting rig setup by a photographer,42,ddim,30,trailing,7.5,16.521,,outputs/sd21_ddim_s30_trailing_cfg7.5/f453.png
+f454,a kitchen that has a bunch of cabinets in it,42,ddim,30,trailing,7.5,16.069,,outputs/sd21_ddim_s30_trailing_cfg7.5/f454.png
+f455,there is a room with distinctive things in the picture,42,ddim,30,trailing,7.5,16.549,,outputs/sd21_ddim_s30_trailing_cfg7.5/f455.png
+f456,there are several sinks and soap dispensers in the bathroom,42,ddim,30,trailing,7.5,17.127,,outputs/sd21_ddim_s30_trailing_cfg7.5/f456.png
+f457,a person sits on a park bench overlooking a large field,42,ddim,30,trailing,7.5,16.373,,outputs/sd21_ddim_s30_trailing_cfg7.5/f457.png
+f458,a person holding a book with a bird sitting on the book,42,ddim,30,trailing,7.5,16.756,,outputs/sd21_ddim_s30_trailing_cfg7.5/f458.png
+f459,a business man photographs a city with his cell phone,42,ddim,30,trailing,7.5,16.086,,outputs/sd21_ddim_s30_trailing_cfg7.5/f459.png
+f460,a pair of red scissors on top of a desk,42,ddim,30,trailing,7.5,16.04,,outputs/sd21_ddim_s30_trailing_cfg7.5/f460.png
+f461,a view of a bathroom with the shower curtain open,42,ddim,30,trailing,7.5,16.06,,outputs/sd21_ddim_s30_trailing_cfg7.5/f461.png
+f462,a woman wearing a dress is riding a bike,42,ddim,30,trailing,7.5,15.958,,outputs/sd21_ddim_s30_trailing_cfg7.5/f462.png
+f463,double-decker buses in the street in residential area,42,ddim,30,trailing,7.5,15.937,,outputs/sd21_ddim_s30_trailing_cfg7.5/f463.png
+f464,a fancy toilet bowl with golden scroll work on it,42,ddim,30,trailing,7.5,15.939,,outputs/sd21_ddim_s30_trailing_cfg7.5/f464.png
+f465,a sandwich and sauce on a white plate,42,ddim,30,trailing,7.5,15.937,,outputs/sd21_ddim_s30_trailing_cfg7.5/f465.png
+f466,man parasailing in the ocean by many other parasailers,42,ddim,30,trailing,7.5,16.062,,outputs/sd21_ddim_s30_trailing_cfg7.5/f466.png
+f467,three women wearing long dresses standing behind a dog,42,ddim,30,trailing,7.5,15.962,,outputs/sd21_ddim_s30_trailing_cfg7.5/f467.png
+f468,a bathroom sink and mirror reflecting the shower and bathtub,42,ddim,30,trailing,7.5,16.028,,outputs/sd21_ddim_s30_trailing_cfg7.5/f468.png
+f469,a variety of food on a table with a few drinks,42,ddim,30,trailing,7.5,16.027,,outputs/sd21_ddim_s30_trailing_cfg7.5/f469.png
+f470,cows graze peacefully in a field with a dormant volcano in the distance,42,ddim,30,trailing,7.5,16.029,,outputs/sd21_ddim_s30_trailing_cfg7.5/f470.png
+f471,a person holding a bit vegetable in their left hand,42,ddim,30,trailing,7.5,16.002,,outputs/sd21_ddim_s30_trailing_cfg7.5/f471.png
+f472,two adult bears play fight in the water,42,ddim,30,trailing,7.5,16.126,,outputs/sd21_ddim_s30_trailing_cfg7.5/f472.png
+f473,a toilet in a tiled stall with rainbow streaks around the room,42,ddim,30,trailing,7.5,16.068,,outputs/sd21_ddim_s30_trailing_cfg7.5/f473.png
+f474,a car is shown covered in dental items at a fair,42,ddim,30,trailing,7.5,16.13,,outputs/sd21_ddim_s30_trailing_cfg7.5/f474.png
+f475,two zebras fighting in a cloud of dust,42,ddim,30,trailing,7.5,16.022,,outputs/sd21_ddim_s30_trailing_cfg7.5/f475.png
+f476,three tourists pose for a picture next to an elephant,42,ddim,30,trailing,7.5,16.219,,outputs/sd21_ddim_s30_trailing_cfg7.5/f476.png
+f477,a group of people in the snow with skis,42,ddim,30,trailing,7.5,16.073,,outputs/sd21_ddim_s30_trailing_cfg7.5/f477.png
+f478,two guys in an office walking towards the chalk board,42,ddim,30,trailing,7.5,16.255,,outputs/sd21_ddim_s30_trailing_cfg7.5/f478.png
+f479,a woman sitting next to a display on the ground of jewelry is talking on the phone,42,ddim,30,trailing,7.5,16.046,,outputs/sd21_ddim_s30_trailing_cfg7.5/f479.png
+f480,a dog is sitting on a couch by a remote,42,ddim,30,trailing,7.5,15.978,,outputs/sd21_ddim_s30_trailing_cfg7.5/f480.png
+f481,a man at a restaurant using his laptop,42,ddim,30,trailing,7.5,16.203,,outputs/sd21_ddim_s30_trailing_cfg7.5/f481.png
+f482,there is a stop sign and someone has vandalized the one beside it,42,ddim,30,trailing,7.5,16.017,,outputs/sd21_ddim_s30_trailing_cfg7.5/f482.png
+f483,white cabinets silver oven sink and refrigerator,42,ddim,30,trailing,7.5,15.981,,outputs/sd21_ddim_s30_trailing_cfg7.5/f483.png
+f484,a woman sitting on the couch with her laptop in the house,42,ddim,30,trailing,7.5,15.956,,outputs/sd21_ddim_s30_trailing_cfg7.5/f484.png
+f485,large clock sitting on the side of a large building,42,ddim,30,trailing,7.5,15.955,,outputs/sd21_ddim_s30_trailing_cfg7.5/f485.png
+f486,a couple of guys are playing ball on a side walk,42,ddim,30,trailing,7.5,15.998,,outputs/sd21_ddim_s30_trailing_cfg7.5/f486.png
+f487,a man walking down a street past a double decker bus,42,ddim,30,trailing,7.5,15.934,,outputs/sd21_ddim_s30_trailing_cfg7.5/f487.png
+f488,a man with a beard in a tie sits with his arms crossed,42,ddim,30,trailing,7.5,16.029,,outputs/sd21_ddim_s30_trailing_cfg7.5/f488.png
+f489,a glass table sitting next to a couch and chair,42,ddim,30,trailing,7.5,16.083,,outputs/sd21_ddim_s30_trailing_cfg7.5/f489.png
+f490,a man is exiting the building and greeting someone,42,ddim,30,trailing,7.5,15.986,,outputs/sd21_ddim_s30_trailing_cfg7.5/f490.png
+f491,"a room with chair, bicycle, television and a christmas tree",42,ddim,30,trailing,7.5,16.088,,outputs/sd21_ddim_s30_trailing_cfg7.5/f491.png
+f492,a guy is showing his prowess while surfing the waves,42,ddim,30,trailing,7.5,15.969,,outputs/sd21_ddim_s30_trailing_cfg7.5/f492.png
+f493,an orange cat perched in a window watching outside,42,ddim,30,trailing,7.5,15.949,,outputs/sd21_ddim_s30_trailing_cfg7.5/f493.png
+f494,a small child that is playing a game on a video game console,42,ddim,30,trailing,7.5,15.956,,outputs/sd21_ddim_s30_trailing_cfg7.5/f494.png
+f495,a man feeding a giraffe through a metal fence,42,ddim,30,trailing,7.5,16.312,,outputs/sd21_ddim_s30_trailing_cfg7.5/f495.png
+f496,a large group of bananas still on the tree,42,ddim,30,trailing,7.5,16.157,,outputs/sd21_ddim_s30_trailing_cfg7.5/f496.png
+f497,a lizard and some bird sitting on some steps,42,ddim,30,trailing,7.5,16.072,,outputs/sd21_ddim_s30_trailing_cfg7.5/f497.png
+f498,small plate of food which includes small pieces of broccoli,42,ddim,30,trailing,7.5,15.88,,outputs/sd21_ddim_s30_trailing_cfg7.5/f498.png
+f499,a young boy who is holding a kite in his hands,42,ddim,30,trailing,7.5,15.865,,outputs/sd21_ddim_s30_trailing_cfg7.5/f499.png
+f500,a beautiful woman cooking food in a kitchen,42,ddim,30,trailing,7.5,16.536,,outputs/sd21_ddim_s30_trailing_cfg7.5/f500.png
