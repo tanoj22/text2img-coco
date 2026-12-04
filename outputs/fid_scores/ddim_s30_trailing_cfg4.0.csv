@@ -1,0 +1,2 @@
+run,image_dir,n_images,n_reference,fid,is_mean,is_std,clip_mean,device,scored_on
+ddim_s30_trailing_cfg4.0,outputs/ddim_s30_trailing_cfg4.0,500,1500,94.123,17.495,2.563,30.877,cuda,2026-12-03
