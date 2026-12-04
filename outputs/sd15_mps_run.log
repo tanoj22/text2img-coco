@@ -1,0 +1,18 @@
+2026-12-04 17:30:31  ======================================================================
+2026-12-04 17:30:31  model=stable-diffusion-v1-5/stable-diffusion-v1-5 run=sd15_ddim_s30_trailing_cfg7.5 prompts=12 seed=42 ddim s30 trailing cfg7.5
+2026-12-04 17:30:31  device=mps dtype=float16 machine=arm64 torch=2.14.1 diffusers=0.35.2 transformers=4.57.6
+2026-12-04 17:30:34  loaded in 3.0s, text encoder 12 layers x 768, prediction=epsilon
+2026-12-04 17:30:52  [sd15_ddim_s30_trailing_cfg7.5] 1/12 f001  17.14s  eta   3.1 min
+2026-12-04 17:31:09  [sd15_ddim_s30_trailing_cfg7.5] 2/12 f002  16.99s  eta   2.8 min
+2026-12-04 17:31:26  [sd15_ddim_s30_trailing_cfg7.5] 3/12 f003  17.06s  eta   2.6 min
+2026-12-04 17:31:43  [sd15_ddim_s30_trailing_cfg7.5] 4/12 f004  17.03s  eta   2.3 min
+2026-12-04 17:32:01  [sd15_ddim_s30_trailing_cfg7.5] 5/12 f005  17.59s  eta   2.0 min
+2026-12-04 17:32:19  [sd15_ddim_s30_trailing_cfg7.5] 6/12 f006  17.89s  eta   1.7 min
+2026-12-04 17:32:37  [sd15_ddim_s30_trailing_cfg7.5] 7/12 f007  17.88s  eta   1.4 min
+2026-12-04 17:32:54  [sd15_ddim_s30_trailing_cfg7.5] 8/12 f009  17.65s  eta   1.2 min
+2026-12-04 17:33:12  [sd15_ddim_s30_trailing_cfg7.5] 9/12 f010  18.05s  eta   0.9 min
+2026-12-04 17:33:31  [sd15_ddim_s30_trailing_cfg7.5] 10/12 f017  18.10s  eta   0.6 min
+2026-12-04 17:33:48  [sd15_ddim_s30_trailing_cfg7.5] 11/12 f020  17.75s  eta   0.3 min
+2026-12-04 17:34:06  [sd15_ddim_s30_trailing_cfg7.5] 12/12 f059  17.55s  eta   0.0 min
+2026-12-04 17:34:06  generated 12 images in 3.5 min, mean 17.56s/image
+2026-12-04 17:34:06  done. images: outputs/sd15_ddim_s30_trailing_cfg7.5  log: outputs/sd15_mps_log.csv

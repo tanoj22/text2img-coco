@@ -1,0 +1,13 @@
+prompt_id,image_id,prompt,category,supercategory,real_image_path
+f001,139,a woman standing in a kitchen by a window,microwave,appliance,data/processed/000000000139.jpg
+f002,632,"bedroom scene with a bookcase, blue comforter and window",chair,furniture,data/processed/000000000632.jpg
+f003,1490,"black and white of a person wearing a wetsuit standing on a surfboard and holding out a paddle, in a large body of water outside",surfboard,sports,data/processed/000000001490.jpg
+f004,8844,an african woman is smiling above a large group of bananas,banana,food,data/processed/000000008844.jpg
+f005,8899,a red bricked building with a green door and graffiti,fire hydrant,outdoor,data/processed/000000008899.jpg
+f006,11699,two women are imposing together as one holds her luggage,suitcase,accessory,data/processed/000000011699.jpg
+f007,11760,three zebra facing the camera in a field,zebra,animal,data/processed/000000011760.jpg
+f009,14380,a steel truss bridge carries a roadway over a rail yard,train,vehicle,data/processed/000000014380.jpg
+f010,15497,a cat is playing with a computer mouse,mouse,electronic,data/processed/000000015497.jpg
+f017,21465,a cabinet with some paint on top of it,vase,indoor,data/processed/000000021465.jpg
+f020,25096,a young boy cutting a skate board shaped cake,knife,kitchen,data/processed/000000025096.jpg
+f059,67534,a man wearing a collar shirt with a blue tie,person,person,data/processed/000000067534.jpg
