@@ -1,0 +1,501 @@
+prompt_id,category,clip_score
+f001,microwave,32.215
+f002,chair,27.474
+f003,surfboard,29.397
+f004,banana,26.748
+f005,fire hydrant,30.936
+f006,suitcase,22.385
+f007,zebra,30.973
+f008,dining table,20.352
+f009,train,26.258
+f010,mouse,22.877
+f011,horse,26.876
+f012,sheep,30.159
+f013,bus,23.745
+f014,bus,29.308
+f015,broccoli,21.361
+f016,tie,17.47
+f017,vase,24.369
+f018,refrigerator,24.318
+f019,broccoli,25.042
+f020,knife,23.546
+f021,skateboard,19.533
+f022,clock,27.885
+f023,refrigerator,27.99
+f024,tv,26.34
+f025,refrigerator,25.859
+f026,wine glass,21.239
+f027,umbrella,20.39
+f028,sports ball,23.029
+f029,sink,29.587
+f030,laptop,23.793
+f031,refrigerator,26.054
+f032,toilet,26.998
+f033,backpack,30.755
+f034,mouse,28.597
+f035,backpack,23.546
+f036,couch,22.335
+f037,dining table,27.259
+f038,tv,25.06
+f039,teddy bear,34.091
+f040,airplane,26.552
+f041,cow,31.862
+f042,bowl,23.769
+f043,banana,24.837
+f044,car,27.47
+f045,book,22.68
+f046,truck,31.563
+f047,keyboard,25.797
+f048,chair,29.81
+f049,bench,24.578
+f050,elephant,30.287
+f051,book,22.246
+f052,baseball bat,24.667
+f053,tennis racket,18.916
+f054,cake,26.504
+f055,spoon,21.374
+f056,baseball glove,24.126
+f057,orange,29.834
+f058,toaster,20.511
+f059,person,16.851
+f060,parking meter,28.685
+f061,chair,22.711
+f062,vase,28.842
+f063,cell phone,28.673
+f064,cell phone,30.547
+f065,bicycle,28.363
+f066,remote,18.423
+f067,orange,31.8
+f068,fire hydrant,31.384
+f069,tennis racket,20.865
+f070,handbag,21.2
+f071,dining table,20.887
+f072,cat,19.094
+f073,tennis racket,31.574
+f074,fire hydrant,28.221
+f075,bowl,22.237
+f076,clock,29.131
+f077,person,21.051
+f078,sink,21.826
+f079,toothbrush,25.359
+f080,broccoli,25.809
+f081,skateboard,18.314
+f082,truck,28.607
+f083,airplane,29.657
+f084,airplane,23.708
+f085,car,29.778
+f086,fork,26.155
+f087,skateboard,18.118
+f088,backpack,27.636
+f089,traffic light,30.087
+f090,airplane,21.437
+f091,oven,21.153
+f092,toilet,27.065
+f093,fork,26.925
+f094,cup,23.395
+f095,carrot,27.519
+f096,tennis racket,27.672
+f097,baseball bat,23.262
+f098,umbrella,28.12
+f099,truck,28.865
+f100,dog,23.617
+f101,frisbee,21.86
+f102,bench,26.655
+f103,surfboard,30.065
+f104,banana,27.074
+f105,dining table,26.864
+f106,bird,28.363
+f107,tie,23.605
+f108,bench,29.184
+f109,dog,17.673
+f110,laptop,23.237
+f111,oven,30.984
+f112,cow,29.409
+f113,orange,26.486
+f114,frisbee,25.437
+f115,apple,25.407
+f116,horse,29.157
+f117,boat,17.56
+f118,cake,28.65
+f119,fire hydrant,27.122
+f120,motorcycle,20.237
+f121,bus,26.849
+f122,skis,27.233
+f123,umbrella,26.815
+f124,bowl,26.456
+f125,elephant,31.696
+f126,clock,24.806
+f127,bicycle,24.926
+f128,spoon,26.595
+f129,fire hydrant,29.075
+f130,zebra,33.759
+f131,microwave,22.577
+f132,remote,15.689
+f133,spoon,27.409
+f134,bird,26.69
+f135,fire hydrant,21.753
+f136,bed,22.407
+f137,elephant,28.825
+f138,wine glass,24.412
+f139,stop sign,28.012
+f140,bottle,24.251
+f141,knife,23.208
+f142,traffic light,29.869
+f143,skateboard,29.193
+f144,apple,27.241
+f145,clock,27.011
+f146,cup,26.694
+f147,refrigerator,22.71
+f148,boat,34.086
+f149,motorcycle,27.481
+f150,fork,26.1
+f151,dog,28.329
+f152,cake,22.189
+f153,hot dog,27.692
+f154,surfboard,29.076
+f155,zebra,32.804
+f156,bear,28.011
+f157,vase,32.726
+f158,microwave,26.226
+f159,car,17.911
+f160,baseball glove,23.13
+f161,banana,22.399
+f162,horse,25.617
+f163,suitcase,28.688
+f164,motorcycle,30.777
+f165,cell phone,22.3
+f166,bicycle,28.335
+f167,bear,27.16
+f168,cup,18.967
+f169,skis,24.897
+f170,bus,28.77
+f171,teddy bear,29.552
+f172,broccoli,25.328
+f173,hot dog,26.595
+f174,cup,24.034
+f175,refrigerator,29.389
+f176,stop sign,27.996
+f177,fire hydrant,27.081
+f178,teddy bear,29.841
+f179,train,25.872
+f180,sandwich,26.567
+f181,boat,31.389
+f182,toothbrush,29.972
+f183,bear,26.448
+f184,parking meter,26.67
+f185,scissors,20.015
+f186,frisbee,22.554
+f187,truck,17.981
+f188,kite,22.713
+f189,spoon,19.919
+f190,kite,24.291
+f191,bottle,22.809
+f192,toothbrush,21.73
+f193,cake,22.642
+f194,laptop,26.375
+f195,microwave,23.559
+f196,oven,28.685
+f197,giraffe,32.669
+f198,bus,29.994
+f199,zebra,30.708
+f200,hot dog,24.881
+f201,horse,21.109
+f202,donut,25.301
+f203,dog,21.764
+f204,bus,19.003
+f205,knife,20.726
+f206,hair drier,23.743
+f207,baseball glove,28.946
+f208,elephant,25.856
+f209,truck,28.887
+f210,spoon,24.684
+f211,cake,30.426
+f212,sports ball,31.652
+f213,bicycle,20.625
+f214,surfboard,30.624
+f215,person,21.632
+f216,bird,22.472
+f217,chair,24.743
+f218,orange,24.263
+f219,parking meter,27.37
+f220,horse,29.591
+f221,handbag,21.928
+f222,refrigerator,25.72
+f223,knife,25.965
+f224,pizza,27.911
+f225,tie,26.006
+f226,giraffe,24.094
+f227,orange,26.505
+f228,dining table,29.238
+f229,backpack,33.563
+f230,umbrella,24.279
+f231,tv,21.689
+f232,carrot,27.547
+f233,toothbrush,28.929
+f234,remote,19.691
+f235,banana,28.068
+f236,laptop,25.725
+f237,oven,28.453
+f238,sheep,31.588
+f239,handbag,19.882
+f240,bottle,25.655
+f241,donut,16.523
+f242,scissors,21.372
+f243,bottle,29.029
+f244,cat,29.282
+f245,parking meter,26.513
+f246,baseball bat,32.689
+f247,snowboard,27.672
+f248,baseball bat,26.758
+f249,oven,31.013
+f250,bench,24.318
+f251,skis,33.515
+f252,broccoli,26.207
+f253,keyboard,17.895
+f254,knife,25.513
+f255,mouse,27.704
+f256,donut,19.606
+f257,bench,23.641
+f258,teddy bear,25.41
+f259,toothbrush,27.159
+f260,zebra,29.573
+f261,tennis racket,22.399
+f262,remote,22.908
+f263,banana,27.093
+f264,toilet,25.969
+f265,donut,24.706
+f266,sports ball,27.175
+f267,skis,29.772
+f268,wine glass,27.1
+f269,pizza,16.348
+f270,stop sign,21.23
+f271,sheep,33.233
+f272,giraffe,25.966
+f273,sandwich,16.253
+f274,pizza,28.822
+f275,keyboard,24.771
+f276,bear,24.504
+f277,laptop,25.943
+f278,stop sign,24.45
+f279,boat,23.461
+f280,spoon,27.819
+f281,baseball bat,23.011
+f282,book,22.099
+f283,skis,26.857
+f284,fork,25.976
+f285,toilet,24.488
+f286,horse,23.035
+f287,hair drier,30.593
+f288,suitcase,23.827
+f289,cat,25.058
+f290,pizza,27.872
+f291,baseball glove,19.873
+f292,scissors,25.322
+f293,baseball bat,23.765
+f294,kite,23.877
+f295,skateboard,20.837
+f296,sheep,31.223
+f297,suitcase,22.485
+f298,kite,23.203
+f299,wine glass,32.073
+f300,sink,30.553
+f301,sports ball,25.49
+f302,cell phone,25.909
+f303,cake,30.24
+f304,scissors,31.49
+f305,train,27.056
+f306,sandwich,25.398
+f307,sports ball,24.177
+f308,couch,21.612
+f309,vase,26.371
+f310,book,25.925
+f311,apple,23.887
+f312,potted plant,26.047
+f313,vase,32.084
+f314,bench,25.44
+f315,baseball glove,28.295
+f316,snowboard,31.81
+f317,tennis racket,29.507
+f318,sports ball,27.807
+f319,handbag,21.061
+f320,keyboard,25.599
+f321,bed,23.038
+f322,apple,28.818
+f323,orange,29.001
+f324,bed,27.496
+f325,baseball glove,25.496
+f326,pizza,28.826
+f327,sandwich,22.873
+f328,carrot,26.229
+f329,cake,28.919
+f330,person,31.177
+f331,cell phone,24.006
+f332,snowboard,28.549
+f333,remote,21.417
+f334,boat,26.934
+f335,suitcase,23.151
+f336,hot dog,30.585
+f337,bed,24.618
+f338,couch,26.768
+f339,elephant,27.768
+f340,apple,22.763
+f341,skis,26.071
+f342,potted plant,24.15
+f343,baseball glove,19.021
+f344,keyboard,29.31
+f345,sheep,29.571
+f346,bowl,32.778
+f347,backpack,23.857
+f348,backpack,18.848
+f349,cup,28.677
+f350,laptop,25.118
+f351,traffic light,24.795
+f352,baseball bat,26.083
+f353,mouse,28.681
+f354,umbrella,25.085
+f355,sandwich,26.789
+f356,wine glass,24.399
+f357,stop sign,25.364
+f358,car,30.957
+f359,keyboard,27.878
+f360,teddy bear,28.462
+f361,train,30.821
+f362,fork,20.052
+f363,bear,27.625
+f364,traffic light,31.527
+f365,tv,25.573
+f366,skateboard,28.057
+f367,suitcase,20.238
+f368,traffic light,28.53
+f369,pizza,28.657
+f370,bicycle,31.508
+f371,airplane,28.416
+f372,frisbee,19.213
+f373,microwave,30.64
+f374,giraffe,28.434
+f375,skis,23.451
+f376,microwave,30.062
+f377,oven,27.771
+f378,snowboard,28.998
+f379,potted plant,21.492
+f380,cup,27.139
+f381,sandwich,24.499
+f382,bear,25.612
+f383,bed,26.197
+f384,motorcycle,26.648
+f385,toilet,30.892
+f386,sheep,28.773
+f387,motorcycle,27.395
+f388,snowboard,24.841
+f389,couch,32.48
+f390,bottle,20.785
+f391,tv,29.252
+f392,clock,24.119
+f393,vase,20.947
+f394,potted plant,17.262
+f395,carrot,26.566
+f396,donut,18.883
+f397,bed,22.898
+f398,tie,23.853
+f399,giraffe,19.751
+f400,donut,28.044
+f401,vase,28.657
+f402,bird,31.263
+f403,skateboard,23.438
+f404,airplane,25.095
+f405,sports ball,25.411
+f406,apple,20.134
+f407,sheep,27.603
+f408,mouse,24.729
+f409,elephant,29.568
+f410,motorcycle,26.744
+f411,clock,28.615
+f412,truck,27.955
+f413,sink,28.376
+f414,train,26.798
+f415,cow,26.866
+f416,surfboard,21.971
+f417,train,26.636
+f418,stop sign,27.251
+f419,cow,29.154
+f420,scissors,26.961
+f421,hair drier,23.043
+f422,airplane,27.339
+f423,bowl,24.438
+f424,bicycle,29.727
+f425,tie,23.478
+f426,chair,24.014
+f427,umbrella,29.244
+f428,bird,23.496
+f429,car,27.947
+f430,couch,23.026
+f431,cow,27.223
+f432,cell phone,28.094
+f433,fork,29.262
+f434,chair,30.661
+f435,carrot,19.702
+f436,stop sign,23.381
+f437,cat,23.189
+f438,potted plant,23.309
+f439,broccoli,27.917
+f440,person,30.67
+f441,mouse,25.09
+f442,bowl,23.56
+f443,knife,23.734
+f444,hot dog,29.05
+f445,remote,24.676
+f446,dog,20.253
+f447,hot dog,11.406
+f448,boat,31.862
+f449,elephant,29.475
+f450,handbag,25.486
+f451,couch,17.302
+f452,frisbee,18.234
+f453,book,26.953
+f454,toaster,29.229
+f455,cat,26.761
+f456,sink,26.43
+f457,car,28.2
+f458,book,24.76
+f459,traffic light,28.091
+f460,scissors,24.045
+f461,sink,30.774
+f462,bicycle,30.272
+f463,tie,30.235
+f464,toilet,24.466
+f465,sandwich,24.732
+f466,kite,28.033
+f467,teddy bear,33.722
+f468,bottle,28.447
+f469,bowl,26.328
+f470,cow,26.313
+f471,carrot,25.828
+f472,bear,29.943
+f473,toilet,27.865
+f474,umbrella,22.927
+f475,zebra,30.504
+f476,person,23.857
+f477,snowboard,31.997
+f478,remote,27.764
+f479,cell phone,29.355
+f480,dog,19.049
+f481,parking meter,21.927
+f482,parking meter,24.093
+f483,apple,25.912
+f484,laptop,24.628
+f485,clock,31.215
+f486,tie,22.564
+f487,handbag,25.627
+f488,dining table,17.951
+f489,wine glass,24.678
+f490,frisbee,21.852
+f491,potted plant,32.129
+f492,surfboard,31.249
+f493,cat,34.94
+f494,tv,20.009
+f495,giraffe,25.027
+f496,banana,25.434
+f497,bird,18.221
+f498,broccoli,25.004
+f499,kite,29.322
+f500,toothbrush,25.548
