@@ -1,0 +1,2 @@
+machine,device,n_images,fid,is_mean,is_std,clip_mean
+Apple M4,cpu,500,79.062,16.483,1.846,30.751

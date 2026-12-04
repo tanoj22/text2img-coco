@@ -1,0 +1,4 @@
+run,model,n_images,fid,fid_vs_real,is_mean,is_std,clip_mean,clip_vs_real,scored_on,m4_sec_per_image,m4_timed_images,clip_diff_sd21_minus_sd15,clip_diff_se,sd21_better_pct,n_pairs
+real_coco,Real COCO,500,79.075,0.0,16.489,1.846,30.751,0.0,cuda,,0,,,,
+ddim_s30_trailing_cfg7.5,SD 1.5,500,93.186,14.111,17.103,2.037,31.286,0.535,cuda,17.556,12,,,,
+sd21_ddim_s30_trailing_cfg7.5,SD 2.1 base,500,92.131,13.056,18.427,1.675,31.555,0.804,cpu,16.671,500,0.268,0.121,51.0,500.0

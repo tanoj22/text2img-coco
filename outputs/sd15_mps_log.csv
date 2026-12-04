@@ -1,0 +1,13 @@
+prompt_id,prompt,seed,scheduler,steps,spacing,cfg,time_sec,clip_score,image_path
+f001,a woman standing in a kitchen by a window,42,ddim,30,trailing,7.5,17.142,,outputs/sd15_ddim_s30_trailing_cfg7.5/f001.png
+f002,"bedroom scene with a bookcase, blue comforter and window",42,ddim,30,trailing,7.5,16.987,,outputs/sd15_ddim_s30_trailing_cfg7.5/f002.png
+f003,"black and white of a person wearing a wetsuit standing on a surfboard and holding out a paddle, in a large body of water outside",42,ddim,30,trailing,7.5,17.061,,outputs/sd15_ddim_s30_trailing_cfg7.5/f003.png
+f004,an african woman is smiling above a large group of bananas,42,ddim,30,trailing,7.5,17.026,,outputs/sd15_ddim_s30_trailing_cfg7.5/f004.png
+f005,a red bricked building with a green door and graffiti,42,ddim,30,trailing,7.5,17.588,,outputs/sd15_ddim_s30_trailing_cfg7.5/f005.png
+f006,two women are imposing together as one holds her luggage,42,ddim,30,trailing,7.5,17.888,,outputs/sd15_ddim_s30_trailing_cfg7.5/f006.png
+f007,three zebra facing the camera in a field,42,ddim,30,trailing,7.5,17.884,,outputs/sd15_ddim_s30_trailing_cfg7.5/f007.png
+f009,a steel truss bridge carries a roadway over a rail yard,42,ddim,30,trailing,7.5,17.651,,outputs/sd15_ddim_s30_trailing_cfg7.5/f009.png
+f010,a cat is playing with a computer mouse,42,ddim,30,trailing,7.5,18.046,,outputs/sd15_ddim_s30_trailing_cfg7.5/f010.png
+f017,a cabinet with some paint on top of it,42,ddim,30,trailing,7.5,18.096,,outputs/sd15_ddim_s30_trailing_cfg7.5/f017.png
+f020,a young boy cutting a skate board shaped cake,42,ddim,30,trailing,7.5,17.752,,outputs/sd15_ddim_s30_trailing_cfg7.5/f020.png
+f059,a man wearing a collar shirt with a blue tie,42,ddim,30,trailing,7.5,17.547,,outputs/sd15_ddim_s30_trailing_cfg7.5/f059.png

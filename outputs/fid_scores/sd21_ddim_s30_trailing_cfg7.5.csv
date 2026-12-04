@@ -1,0 +1,2 @@
+run,image_dir,n_images,n_reference,fid,is_mean,is_std,clip_mean,device,scored_on
+sd21_ddim_s30_trailing_cfg7.5,outputs/sd21_ddim_s30_trailing_cfg7.5,500,1500,92.131,18.427,1.675,31.555,cpu,2026-12-04
