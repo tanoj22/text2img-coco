@@ -323,8 +323,9 @@ def build():
     pair.setStyle(TableStyle([("VALIGN", (0, 0), (-1, -1), "TOP"), ("LEFTPADDING", (0, 0), (-1, -1), 0),
                               ("RIGHTPADDING", (0, 0), (0, 0), 10), ("RIGHTPADDING", (1, 0), (1, 0), 0)]))
     story += [pair, Spacer(1, 5), fig(FIG / "m3_cfg_metrics.png", TEXT_W, photo=False),
-              cap(t["cfg_caption"]), Spacer(1, 4), h2("Embedding choice"), body(t["embedding"]),
-              PageBreak(), fig(FIG / "m3_cfg_examples.png", TEXT_W * 0.62), cap(t["cfg_examples_caption"]),
+              cap(t["cfg_caption"]),
+              PageBreak(), h2("Embedding choice"), body(t["embedding"]), Spacer(1, 6),
+              fig(FIG / "m3_cfg_examples.png", TEXT_W * 0.62), cap(t["cfg_examples_caption"]),
               PageBreak()]
 
     # 2.4 model comparison
